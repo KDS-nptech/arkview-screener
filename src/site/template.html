@@ -1,0 +1,378 @@
+<title>Arkview Garage Screener</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Every structured parking garage in the US, the ones for sale, and a rough acquisition ROI, calibrated to Arkview Capital's six garages. Independent work from public data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap">
+<style>
+/* Layout: a parking ledger. White paper, deep navy ink from Arkview's palette, the blue parking sign
+   as the mark, and lot-stripe yellow reserved for live opportunities. One sticky bar of views. */
+:root {
+  --paper: #ffffff;
+  --surface: #eaeff6;
+  --surface-2: #f5f7fb;
+  --ink: #172536;
+  --muted: #4b5b70;
+  --faint: #7d8a9c;
+  --line: #d4dce8;
+  --navy: #033470;
+  --navy-ink: #ffffff;
+  --link: #0b4fa3;
+  --stripe: #e8b21a;
+  --stripe-ink: #2a2000;
+  --teal: #0f7c86;
+  --plum: #6b5ca5;
+  --slate: #8a97a8;
+  --good: #1f7a4d;
+  --warn: #b26b00;
+  --bad: #b3261e;
+  --display: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --body: "Poppins", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --radius: 6px;
+  --shadow: 0 1px 2px rgba(23, 37, 54, .08), 0 4px 16px rgba(23, 37, 54, .06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0d1520; --surface: #172436; --surface-2: #121c2a; --ink: #e6ecf4; --muted: #a9b6c7; --faint: #7d8a9c;
+    --line: #2a3a50; --navy: #6ea1e6; --navy-ink: #0d1520; --link: #8fb8f0; --stripe: #f2c230; --stripe-ink: #2a2000;
+    --teal: #45b4be; --plum: #a596dc; --slate: #8a97a8; --good: #5cc38f; --warn: #e5a23a; --bad: #ef7a72;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 16px rgba(0, 0, 0, .3);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0d1520; --surface: #172436; --surface-2: #121c2a; --ink: #e6ecf4; --muted: #a9b6c7; --faint: #7d8a9c;
+  --line: #2a3a50; --navy: #6ea1e6; --navy-ink: #0d1520; --link: #8fb8f0; --stripe: #f2c230; --stripe-ink: #2a2000;
+  --teal: #45b4be; --plum: #a596dc; --slate: #8a97a8; --good: #5cc38f; --warn: #e5a23a; --bad: #ef7a72;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 16px rgba(0, 0, 0, .3);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-weight: 300; font-size: 15px; line-height: 1.55; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--paper); }
+a { color: var(--link); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+h1, h2, h3, h4 { font-family: var(--display); color: var(--ink); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); font-weight: 700; line-height: 1.12; }
+h2 { font-size: 1.45rem; font-weight: 650; line-height: 1.2; }
+h3 { font-size: 1.08rem; font-weight: 650; }
+h4 { font-size: .95rem; font-weight: 600; }
+p { margin: 0; max-width: 68ch; }
+strong, b { font-weight: 500; }
+.num, td.n, .kpi .v, .tab { font-family: var(--display); font-variant-numeric: tabular-nums; }
+.eyebrow { font-family: var(--display); font-size: .72rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+.muted { color: var(--muted); }
+.small { font-size: .85rem; }
+.tiny { font-size: .76rem; }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.inner { max-width: 1240px; margin: 0 auto; }
+
+/* header */
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--paper); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; gap: 14px; padding-block: 10px; flex-wrap: wrap; }
+.mark { width: 34px; height: 34px; border-radius: 5px; background: var(--navy); color: var(--navy-ink); display: grid; place-items: center; font: 800 21px/1 var(--display); flex: none; }
+.brand { display: flex; flex-direction: column; min-width: 0; }
+.brand .t { font: 700 1.05rem/1.15 var(--display); }
+.brand .s { font-size: .76rem; color: var(--muted); }
+nav.views { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; margin-left: auto; max-width: 100%; }
+nav.views::-webkit-scrollbar { display: none; }
+nav.views a { font: 500 .86rem/1 var(--display); color: var(--muted); text-decoration: none; padding: 9px 11px; border-radius: 5px; white-space: nowrap; }
+nav.views a:hover { color: var(--ink); background: var(--surface-2); }
+nav.views a[aria-current="page"] { color: var(--navy-ink); background: var(--navy); }
+@media (max-width: 760px) { nav.views { order: 3; width: 100%; margin-left: 0; } .theme-btn { margin-left: auto; } }
+.theme-btn { border: 1px solid var(--line); background: var(--paper); color: var(--muted); border-radius: 5px; padding: 6px 8px; font: 500 .78rem var(--display); cursor: pointer; }
+
+main { padding-block: 26px 60px; }
+section.view { display: grid; gap: 26px; }
+.lead { font-size: 1.04rem; color: var(--muted); max-width: 72ch; }
+.grid { display: grid; gap: 16px; }
+.g2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.g3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.g4 { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.panel { background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; min-width: 0; }
+.panel.plain { background: transparent; }
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; min-width: 0; display: grid; gap: 10px; align-content: start; }
+.card:hover { box-shadow: var(--shadow); }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.kpi { border-left: 3px solid var(--navy); padding: 4px 0 4px 12px; }
+.kpi .v { font-size: 1.75rem; font-weight: 700; line-height: 1.1; }
+.kpi .l { font-size: .82rem; color: var(--muted); }
+.kpi.y { border-left-color: var(--stripe); }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.between { justify-content: space-between; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { font: 500 .72rem/1 var(--display); padding: 5px 7px; border-radius: 4px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); white-space: nowrap; }
+.chip.sale { background: var(--stripe); color: var(--stripe-ink); border-color: transparent; }
+.chip.core { background: var(--navy); color: var(--navy-ink); border-color: transparent; }
+.chip.public { background: var(--teal); color: #fff; border-color: transparent; }
+.chip.anchored { background: var(--plum); color: #fff; border-color: transparent; }
+.chip.institutional { background: var(--slate); color: #fff; border-color: transparent; }
+.chip.ark { background: transparent; color: var(--navy); border: 1.5px solid var(--navy); }
+.score { font: 700 1.25rem/1 var(--display); color: var(--navy); }
+.scorebar { height: 6px; background: var(--surface); border-radius: 3px; overflow: hidden; display: flex; }
+.scorebar span { display: block; height: 100%; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 18px; }
+.facts div { min-width: 0; }
+.facts dt { font-size: .74rem; color: var(--muted); }
+.facts dd { margin: 0; font: 600 .98rem/1.3 var(--display); overflow-wrap: anywhere; }
+.src { font-size: .74rem; color: var(--faint); }
+button, select, input { font: inherit; }
+.btn { border: 1px solid var(--navy); background: var(--navy); color: var(--navy-ink); border-radius: 5px; padding: 8px 12px; font: 600 .84rem var(--display); cursor: pointer; }
+.btn.ghost { background: transparent; color: var(--navy); }
+.btn:hover { filter: brightness(1.08); }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+.controls label { display: grid; gap: 3px; font-size: .74rem; color: var(--muted); }
+.controls select, .controls input[type="search"], .controls input[type="number"] { border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 5px; padding: 7px 8px; min-width: 0; }
+.controls input[type="search"] { width: min(260px, 100%); }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+table { border-collapse: collapse; width: 100%; font-size: .86rem; }
+th { font: 600 .74rem var(--display); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); text-align: left; padding: 9px 10px; background: var(--surface-2); border-bottom: 1px solid var(--line); white-space: nowrap; position: sticky; top: 0; }
+th.n, td.n { text-align: right; }
+td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr.click { cursor: pointer; }
+tr.click:hover td { background: var(--surface-2); }
+td .nm { font-weight: 500; color: var(--ink); }
+.note { border-left: 3px solid var(--stripe); background: var(--surface-2); padding: 10px 14px; border-radius: 0 var(--radius) var(--radius) 0; font-size: .9rem; }
+.note.navy { border-left-color: var(--navy); }
+.disclaimer { font-size: .76rem; color: var(--faint); border-top: 1px solid var(--line); padding-top: 14px; }
+.list { display: grid; gap: 12px; }
+ol.limits { padding-left: 1.2em; display: grid; gap: 14px; margin: 0; }
+ol.limits li { padding-left: 4px; }
+ol.limits h4 { margin-bottom: 4px; }
+.two { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
+
+/* map */
+.mapbox { position: relative; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-2); overflow: hidden; }
+.mapbox canvas { display: block; width: 100%; height: clamp(320px, 62vh, 640px); touch-action: none; cursor: grab; }
+.mapbox.small canvas { height: 300px; }
+.legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: .78rem; color: var(--muted); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+.tip { position: absolute; pointer-events: none; background: var(--paper); color: var(--ink); border: 1px solid var(--line); box-shadow: var(--shadow); border-radius: 5px; padding: 7px 9px; font-size: .78rem; max-width: 260px; }
+.mapzoom { position: absolute; right: 10px; top: 10px; display: grid; gap: 4px; }
+.mapzoom button { width: 32px; height: 32px; border-radius: 5px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: 600 1rem var(--display); cursor: pointer; }
+
+/* garage section diagram: one bar per level */
+.levels { display: grid; gap: 3px; }
+.levels .lv { display: grid; grid-template-columns: 34px 1fr; gap: 8px; align-items: center; font: 600 .72rem var(--display); color: var(--muted); }
+.levels .lv span.b { height: 14px; background: repeating-linear-gradient(90deg, var(--navy) 0 9px, transparent 9px 12px); opacity: .85; border-radius: 2px; }
+.levels .lv.under span.b { opacity: .45; }
+.levels .ground { border-top: 2px solid var(--ink); margin-top: 2px; }
+
+/* roi */
+.roi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 20px; align-items: start; }
+@media (max-width: 960px) { .roi { grid-template-columns: 1fr; } }
+fieldset { border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px 12px; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 12px; }
+legend { font: 600 .74rem var(--display); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding: 0 4px; }
+.inp { display: grid; gap: 3px; min-width: 0; align-content: start; }
+.inp label { font-size: .74rem; color: var(--muted); }
+.inp input { border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 5px; padding: 6px 8px; font: 500 .9rem var(--display); font-variant-numeric: tabular-nums; width: 100%; }
+.inp .hint { font-size: .68rem; color: var(--faint); }
+.out .big { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+.out .big div { border-top: 3px solid var(--navy); padding-top: 6px; }
+.out .big .v { font: 700 1.45rem/1.15 var(--display); font-variant-numeric: tabular-nums; }
+.out .big .l { font-size: .76rem; color: var(--muted); }
+.sens td { text-align: center; font-family: var(--display); font-variant-numeric: tabular-nums; }
+.sens td.base { outline: 2px solid var(--navy); outline-offset: -2px; font-weight: 700; }
+.funnel { display: grid; gap: 8px; }
+.funnel .st { display: grid; grid-template-columns: minmax(0, 260px) 1fr 90px; gap: 10px; align-items: center; font-size: .86rem; }
+.funnel .st .bar2 { height: 16px; background: var(--navy); border-radius: 2px; min-width: 2px; }
+.funnel .st .bar2.y { background: var(--stripe); }
+@media (max-width: 640px) { .funnel .st { grid-template-columns: 1fr 70px; } .funnel .st .bar2 { grid-column: 1 / -1; } }
+.cmpbar { display: grid; grid-template-columns: 120px 1fr 64px; gap: 8px; align-items: center; font-size: .8rem; }
+.cmpbar .track { position: relative; height: 10px; background: var(--surface); border-radius: 5px; }
+.cmpbar .fill { position: absolute; left: 0; top: 0; bottom: 0; background: var(--navy); border-radius: 5px; }
+.cmpbar .tick { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--stripe); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+
+<header class="top wrap">
+  <div class="inner bar">
+    <div class="mark" aria-hidden="true">P</div>
+    <div class="brand"><span class="t">Garage Screener</span><span class="s">Built for Arkview Capital from public data &middot; <span id="asof"></span></span></div>
+    <nav class="views" id="nav" aria-label="Views">
+      <a href="#overview" data-view="overview">Overview</a>
+      <a href="#forsale" data-view="forsale">For Sale</a>
+      <a href="#ranked" data-view="ranked">Ranked</a>
+      <a href="#map" data-view="map">Map</a>
+      <a href="#roi" data-view="roi">ROI</a>
+      <a href="#markets" data-view="markets">Markets</a>
+      <a href="#calibration" data-view="calibration">Calibration</a>
+      <a href="#methods" data-view="methods">Methods</a>
+      <a href="#refine" data-view="refine">Refine</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch light or dark">Theme</button>
+  </div>
+</header>
+
+<main class="wrap"><div class="inner" id="app"></div></main>
+
+<footer class="wrap"><div class="inner disclaimer" id="foot"></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const G = D.g;                      // columnar garages
+const N = G.id.length;
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const LANES = D.dicts.lanes, USES = D.dicts.uses, TYPES = D.dicts.types, SRC = D.dicts.spaceSrc;
+const CITY = D.dicts.cities, METRO = D.dicts.metros;
+const LANE_LABEL = { core: "Core", public: "Public", anchored: "Anchored", institutional: "Institutional" };
+const LANE_COLOR = () => ({ core: css("--navy"), public: css("--teal"), anchored: css("--plum"), institutional: css("--slate") });
+function css(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
+const idx = Object.create(null); G.id.forEach((id, i) => idx[id] = i);
+const listingByGarage = Object.create(null);
+D.listings.forEach((l, k) => { if (l.garage_id) (listingByGarage[l.garage_id] ||= []).push(k); });
+const arkByGarage = Object.create(null);
+(D.arkview || []).forEach(a => { if (a.garage_id) arkByGarage[a.garage_id] = a; });
+
+// ---------- formatting
+const fmtInt = v => v == null || isNaN(v) ? "n/a" : Math.round(v).toLocaleString("en-US");
+function fmtMoney(v, dp) {
+  if (v == null || isNaN(v)) return "n/a";
+  const a = Math.abs(v), s = v < 0 ? "-" : "";
+  if (a >= 1e9) return s + "$" + (a / 1e9).toFixed(dp ?? 2) + "B";
+  if (a >= 1e6) return s + "$" + (a / 1e6).toFixed(dp ?? 1) + "M";
+  if (a >= 1e4) return s + "$" + Math.round(a / 1e3).toLocaleString("en-US") + "K";
+  return s + "$" + Math.round(a).toLocaleString("en-US");
+}
+const fmtPct = (v, dp = 1) => v == null || isNaN(v) ? "n/a" : (v * 100).toFixed(dp) + "%";
+const fmtBig = v => v == null || isNaN(v) ? "n/a" : v >= 1e6 ? (v / 1e6).toFixed(1) + "M" : v >= 1e4 ? Math.round(v / 1e3).toLocaleString("en-US") + "K" : Math.round(v).toLocaleString("en-US");
+const fmtX = v => v == null || isNaN(v) ? "n/a" : v.toFixed(2) + "x";
+function garageName(i) {
+  const n = G.n[i];
+  if (n) return n;
+  const c = CITY[G.c[i]] || "";
+  return (TYPES[G.ty[i]] === "underground" ? "Underground garage" : "Unnamed garage") + (c ? ", " + c : "");
+}
+function place(i) { const c = CITY[G.c[i]]; return (c ? c + ", " : "") + G.st[i]; }
+function laneOf(i) { return LANES[G.ln[i]]; }
+
+// ---------- ROI (mirror of src/roi/model.py)
+function pmt(rate, n, pv) { if (pv <= 0) return 0; if (rate === 0) return pv / n; const r = rate / 12; return pv * r / (1 - Math.pow(1 + r, -n * 12)) * 12; }
+function balance(rate, n, pv, yrs) { if (pv <= 0) return 0; const r = rate / 12, k = yrs * 12; if (r === 0) return pv * (1 - k / (n * 12)); const pay = pv * r / (1 - Math.pow(1 + r, -n * 12)); return pv * Math.pow(1 + r, k) - pay * (Math.pow(1 + r, k) - 1) / r; }
+function irr(cfs) {
+  if (!cfs.length || cfs[0] >= 0 || cfs.slice(1).every(c => c <= 0)) return null;
+  let lo = -0.99, hi = 2.0;
+  const npv = r => cfs.reduce((a, c, t) => a + c / Math.pow(1 + r, t), 0);
+  if (npv(lo) * npv(hi) > 0) return null;
+  for (let k = 0; k < 200; k++) { const mid = (lo + hi) / 2; if (npv(lo) * npv(mid) <= 0) hi = mid; else lo = mid; }
+  return (lo + hi) / 2;
+}
+function roi(x0) {
+  const x = Object.assign({}, x0, { hold_years: Math.max(1, Math.round(x0.hold_years || 1)), io_years: Math.max(0, Math.round(x0.io_years || 0)) });
+  const s = x.spaces;
+  const gm = s * x.monthly_share * x.monthly_occupancy * x.monthly_rate * 12;
+  const gt = s * (1 - x.monthly_share) * x.transient_occupancy * x.transient_ticket * x.operating_days;
+  const net = (gm + gt) / (1 + x.parking_tax);
+  const rev1 = net + x.other_income;
+  const opex1 = x.opex_pct * rev1;
+  const gr1 = x.ground_rent || 0;
+  const ct = x.cap_rate + x.property_tax_rate;
+  const incomeValue = ct > 0 ? (rev1 - opex1 - gr1) / ct : 0;
+  const price = x.price ? x.price : incomeValue;
+  const taxBase = x.price ? Math.min(price, Math.max(0, incomeValue)) : price;
+  const tax1 = x.property_tax_rate * taxBase;
+  const noi1 = rev1 - opex1 - gr1 - tax1;
+  const loan = x.ltv * price, acq = x.acq_cost_pct * price, equity = price + acq - loan;
+  const dsIO = loan * x.rate, dsAm = pmt(x.rate, x.amort_years, loan);
+  const years = [], un = [-(price + acq)], lv = [-equity];
+  let rev = rev1, opx = opex1, gr = gr1, tax = tax1;
+  for (let y = 1; y <= x.hold_years; y++) {
+    if (y > 1) { rev *= 1 + x.revenue_growth; opx *= 1 + x.expense_growth; gr *= 1 + x.expense_growth; tax *= 1 + x.expense_growth; }
+    const noi = rev - opx - gr - tax;
+    const res = x.reserve_per_space * s * Math.pow(1 + x.expense_growth, y - 1);
+    const ds = y <= x.io_years ? dsIO : dsAm;
+    const cu = noi - res, cl = cu - ds;
+    years.push({ year: y, revenue: rev, opex: opx, ground_rent: gr, property_tax: tax, noi, reserve: res, debt_service: ds, cf_unlevered: cu, cf_levered: cl, dscr: ds ? noi / ds : null });
+    un.push(cu); lv.push(cl);
+  }
+  const fwd = rev * (1 + x.revenue_growth) - (opx + gr + tax) * (1 + x.expense_growth);
+  const goingIn = price ? noi1 / price : null;
+  const baseCap = (!x.exit_at_market && goingIn != null && goingIn > x.cap_rate) ? goingIn : x.cap_rate;
+  const exitCap = baseCap + x.exit_cap_spread;
+  const sale = exitCap > 0 ? fwd / exitCap * (1 - x.sale_cost_pct) : 0;
+  const amYears = Math.max(0, x.hold_years - x.io_years);
+  const bal = amYears > 0 ? balance(x.rate, x.amort_years, loan, amYears) : loan;
+  un[un.length - 1] += sale; lv[lv.length - 1] += sale - bal;
+  return {
+    gross_monthly: gm, gross_transient: gt, revenue_y1: rev1, opex_y1: opex1, ground_rent_y1: gr1, property_tax_y1: tax1, tax_base: taxBase, income_value: incomeValue, noi_y1: noi1,
+    reserve_y1: x.reserve_per_space * s, price, price_per_space: s ? price / s : null, noi_per_space: s ? noi1 / s : null,
+    revenue_per_space: s ? rev1 / s : null, going_in_cap: goingIn, exit_cap: exitCap, exit_value: sale, loan, equity,
+    debt_service_y1: years[0] ? years[0].debt_service : null, dscr_y1: years[0] ? years[0].dscr : null,
+    debt_yield: loan ? noi1 / loan : null, cash_on_cash_y1: equity > 0 ? years[0].cf_levered / equity : null,
+    unlevered_irr: irr(un), levered_irr: irr(lv), equity_multiple: (() => { const ctb = equity + lv.slice(1).reduce((a, b) => a + (b < 0 ? -b : 0), 0), dst = lv.slice(1).reduce((a, b) => a + (b > 0 ? b : 0), 0); return equity > 0 && ctb > 0 ? dst / ctb : null; })(),
+    loan_balance_exit: bal, years
+  };
+}
+function garageDefaults(i) {
+  // defaults computed once in Python (src/roi/defaults.py) and shipped per garage, so the site and the model agree
+  const c = D.params.roi, m = D.metroIndex[G.m[i]] != null ? D.metros[D.metroIndex[G.m[i]]] : null;
+  const tier = m && m.tier ? m.tier : "other";
+  return {
+    spaces: G.sp[i] || 300, spaces_assumed: !G.sp[i], monthly_rate: G.mr[i], transient_ticket: G.tk[i],
+    parking_tax: G.tx[i] || 0, property_tax_rate: G.pt[i] ?? D.stateTax[G.st[i]] ?? 0.015,
+    cap_rate: G.cr[i], opex_pct: G.ox[i], other_income: 0, price: null, loc_factor: G.lf[i], tier,
+    monthly_share: c.monthly_share, monthly_occupancy: c.monthly_occupancy, transient_occupancy: c.transient_occupancy,
+    operating_days: c.operating_days, reserve_per_space: c.reserve_per_space, acq_cost_pct: c.acq_cost_pct, ltv: c.ltv, rate: c.rate,
+    amort_years: c.amort_years, io_years: c.io_years, revenue_growth: c.revenue_growth, expense_growth: c.expense_growth,
+    hold_years: c.hold_years, exit_cap_spread: c.exit_cap_spread, sale_cost_pct: c.sale_cost_pct
+  };
+}
+
+// ---------- router
+const app = $("#app");
+const views = { overview, forsale, ranked, map: mapView, roi: roiView, markets, calibration, methods, refine };
+function route() {
+  const h = (location.hash || "#overview").slice(1);
+  let v = h, arg = null;
+  if (h.startsWith("garage-")) { v = "garage"; arg = h.slice(7); }
+  if (h.startsWith("listing-")) { v = "listing"; arg = h.slice(8); }
+  document.querySelectorAll("#nav a").forEach(a => { if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  app.innerHTML = "";
+  if (v === "garage") garageView(arg);
+  else if (v === "listing") listingView(arg);
+  else (views[v] || overview)();
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+
+// ---------- shared pieces
+function el(html) { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstElementChild; }
+function laneChip(i) { const l = laneOf(i); return `<span class="chip ${l}">${LANE_LABEL[l] || l}</span>`; }
+function scoreBar(i) {
+  const p = G.ps[i], cols = [css("--navy"), css("--link"), css("--teal"), css("--plum"), css("--slate"), css("--stripe")];
+  return `<div class="scorebar" title="Size ${p[0]}, density ${p[1]}, demand mix ${p[2]}, metro ${p[3]}, structure ${p[4]}, lane ${p[5]}">${p.map((v, k) => `<span style="width:${v}%;background:${cols[k]}"></span>`).join("")}</div>`;
+}
+function saleChip(i) { return listingByGarage[G.id[i]] ? `<span class="chip sale">For sale</span>` : ""; }
+function arkChip(i) { return arkByGarage[G.id[i]] ? `<span class="chip ark">Arkview owns</span>` : ""; }
+function sellerChip(i) { return G.sl && G.sl[i] ? `<a class="chip sale" href="#forsale" title="Owner already selling garages: see Seller Programs on the For Sale tab">${G.sl[i] === 2 ? "Mobile Infrastructure" : "InterPark-linked"}</a>` : ""; }
+function disclaimerText() {
+  return `Independent work by Kyle D'Souza from public data (Overture Maps ${esc(D.meta.overture_release)}, OpenStreetMap contributors, US Census LODES 2023 and TIGER 2024, public listings and records). Not affiliated with or endorsed by Arkview Capital. Estimates are marked with ~ and every figure carries its source. Built ${esc(D.meta.built)}.`;
+}
+
+// ---------- views
+__VIEWS__
+
+
+// ---------- boot
+$("#asof").textContent = D.meta.built_short;
+$("#foot").textContent = disclaimerText();
+(function themeInit() {
+  let t = null; try { t = localStorage.getItem("gs-theme"); } catch (e) { }
+  if (t) document.documentElement.setAttribute("data-theme", t);
+  $("#themeBtn").addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    const nx = cur === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", nx);
+    try { localStorage.setItem("gs-theme", nx); } catch (e) { }
+    route();
+  });
+})();
+route();
+</script>
+

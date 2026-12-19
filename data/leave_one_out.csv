@@ -1,0 +1,7 @@
+garage,loo_score,loo_percentile,jobs_only_percentile,jobs_800,office_800,hotel_800,transit_800,venue_800,civic_800,cbsa_jobs
+Prince Garage,87.5,96.9,90.8,44373.0,5166.0,32.0,11.0,4.0,8.0,9498607.0
+One Dallas Center Garage,88.7,96.1,96.7,86999.0,61545.0,30.0,10.0,38.0,21.0,4175571.0
+Central Station Garage,49.5,74.5,16.0,2238.0,408.0,7.0,2.0,10.0,0.0,640441.0
+Logan Square Garage,100.0,99.4,98.8,149956.0,93783.0,36.0,11.0,33.0,76.0,2980509.0
+Times Square Garage,86.0,94.4,100.0,512765.0,313941.0,206.0,39.0,355.0,38.0,9498607.0
+Columbia Garage,92.6,98.1,89.7,40769.0,28684.0,56.0,11.0,39.0,67.0,1516991.0

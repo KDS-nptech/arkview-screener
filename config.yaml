@@ -1,0 +1,48 @@
+# Arkview Garage Screener configuration, as of the 26 October 2026 build. Every ROI default is shown on
+# the site with its source (ROI tab), and site/data.json carries the same values under params.roi.
+
+overture_release: "2026-10-21.0"
+
+universe:
+  structured_parking_tags: [multi-storey, underground, rooftop, deck]
+  footprint_merge_overlap: 0.30      # share of the smaller footprint
+  point_attach_m: 25
+  entrance_group_m: 60
+  min_untagged_footprint_m2: 400     # unnamed, untagged footprints below this are dropped (house garages, sheds, carports)
+
+fit:
+  arkview_spaces: {Prince Garage: 200, One Dallas Center Garage: 956, Central Station Garage: 193, Logan Square Garage: 704, Times Square Garage: 100, Columbia Garage: 607}
+  points: {size: 20, density: 30, demand_mix: 20, metro: 10, structure: 10, lane: 10}
+  lane_points: {core_commercial: 10, unclassified: 7, hotel_anchored: 8, public: 6, retail_anchored: 4, institutional: 2}
+
+listings:
+  price_check_cheap: 0.6667          # an ask under this share of the modeled value withholds the IRR
+  price_check_rich: 1.5              # an ask above this multiple of the modeled value is flagged
+
+roi:
+  monthly_share: 0.55
+  monthly_occupancy: 0.90
+  transient_occupancy: 0.55
+  operating_days: 330
+  opex_pct: 0.35
+  opex_pct_automated: 0.25
+  reserve_per_space: 150
+  acq_cost_pct: 0.02
+  ltv: 0.55
+  rate: 0.0725
+  amort_years: 25
+  io_years: 0
+  revenue_growth: 0.025
+  expense_growth: 0.03
+  hold_years: 5
+  exit_cap_spread: 0.0025            # over the higher of the tier's market cap and the going-in cap
+  sale_cost_pct: 0.02
+  # location factor: a garage's rates are the metro's CBD rates times (jobs within 800 m / the metro's
+  # core jobs within 800 m) ^ exponent, floored; the core is the 90th percentile garage in the metro
+  loc_factor_exponent: 0.35
+  loc_factor_floor: 0.40
+  transient_ticket_share_of_daily: 1.40   # fitted so seven Mobile Infrastructure garages match its reported revenue per space
+  cap_rate_by_tier: {gateway: 0.07, major: 0.0725, secondary: 0.0775, other: 0.085}
+  default_cbd_monthly: 150           # last-resort fallback; unresearched metros use the size fit in site/data.json params.rate_fit
+  default_cbd_daily: 15
+  replacement_cost_per_space: 33300  # WGI 2026 national median, above-grade structure

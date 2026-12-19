@@ -1,0 +1,516 @@
+cbsa,metro,tier,ranked_garages,ranked_spaces,top_fit,core_jobs_800m,cbd_monthly,cbd_daily,rate_source,rate_url,rate_note,city_parking_tax,parking_taxes,spothero_url,spothero_commuter,spothero_monthly_avg,spothero_featured_monthly,for_sale
+10100,"Aberdeen, SD",other,1,204,0,3469.0,,,config default,,,,,,,,,0
+10140,"Aberdeen, WA",other,3,97,0,2821.0,,,config default,,,,,,,,,0
+10220,"Ada, OK",other,1,568,0,0.0,,,config default,,,,,,,,,0
+10420,"Akron, OH",other,37,20533,0,18399.0,,,config default,,,,,,,,,0
+10580,"Albany-Schenectady-Troy, NY",secondary,42,28659,7,46209.0,100.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/albany-parking,Unreserved monthly and all-day transient in the CBD core. Daily raised from $12 to $15 after the SpotHero cross-check (commuter $20).,,,https://spothero.com/city/albany-parking,$20 to $20,,,0
+10740,"Albuquerque, NM",secondary,51,23413,3,18986.0,60.0,8.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/albuquerque-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/albuquerque-parking,$4 to $7,,,0
+10780,"Alexandria, LA",other,4,2471,0,7091.0,,,config default,,,,,,,,,0
+10900,"Allentown-Bethlehem-Easton, PA-NJ",other,43,23497,0,12965.0,,,config default,,,,,,,,,0
+11020,"Altoona, PA",other,5,3766,0,4751.0,,,config default,,,,,,,,,0
+11100,"Amarillo, TX",other,12,4307,0,11474.0,,,config default,,,,,,,,,0
+11180,"Ames, IA",other,5,2930,0,4873.0,,,config default,,,,,,,,,0
+11200,"Amherst Town-Northampton, MA",other,2,459,0,10025.0,,,config default,,,,,,,,,0
+11220,"Amsterdam, NY",other,1,333,0,2014.0,,,config default,,,,,,,,,0
+11260,"Anchorage, AK",other,26,15155,0,16248.0,,,config default,,,,,,,,,0
+11460,"Ann Arbor, MI",other,19,10609,0,17719.0,,,config default,,,,,,,,,0
+11500,"Anniston-Oxford, AL",other,3,2045,0,5472.0,,,config default,,,,,,,,,0
+11540,"Appleton, WI",other,9,4024,0,9372.0,,,config default,,,,,,,,,0
+11680,"Arkansas City-Winfield, KS",other,4,512,0,1491.0,,,config default,,,,,,,,,0
+11700,"Asheville, NC",other,32,12741,0,15839.0,,,config default,,,,,,,,,0
+11820,"Astoria, OR",other,1,138,0,1855.0,,,config default,,,,,,,,,0
+11900,"Athens, OH",other,4,1135,0,6009.0,,,config default,,,,,,,,,0
+12020,"Athens-Clarke County, GA",other,37,15535,0,6091.0,,,config default,,,,,,,,,0
+12060,"Atlanta-Sandy Springs-Roswell, GA",major,658,431609,77,51933.0,120.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/atlanta-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/atlanta-parking,$10 to $20,,,0
+12100,"Atlantic City-Hammonton, NJ",other,35,39224,0,13288.0,,,config default,,,,,,,,,0
+12180,"Auburn, NY",other,1,494,0,4028.0,,,config default,,,,,,,,,0
+12220,"Auburn-Opelika, AL",other,8,3638,0,3591.0,,,config default,,,,,,,,,0
+12260,"Augusta-Richmond County, GA-SC",other,20,10039,0,21870.0,,,config default,,,,,,,,,0
+12300,"Augusta-Waterville, ME",other,2,898,0,5952.0,,,config default,,,,,,,,,0
+12420,"Austin-Round Rock-San Marcos, TX",major,355,207260,36,61073.0,200.0,22.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/austin-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/austin-parking,$10 to $24,,,0
+12540,"Bakersfield-Delano, CA",other,34,10341,0,13637.0,,,config default,,,,,,,,,0
+12580,"Baltimore-Columbia-Towson, MD",major,267,145557,32,50446.0,160.0,18.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/baltimore-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/baltimore-parking,$12 to $21,,,0
+12620,"Bangor, ME",other,3,2185,0,6812.0,,,config default,,,,,,,,,0
+12700,"Barnstable Town, MA",other,1,435,0,784.0,,,config default,,,,,,,,,0
+12740,"Barre, VT",other,3,889,0,4768.0,,,config default,,,,,,,,,0
+12780,"Bartlesville, OK",other,3,1445,0,5307.0,,,config default,,,,,,,,,0
+12940,"Baton Rouge, LA",other,28,16523,0,11542.0,,,config default,,,,,,,,,0
+12980,"Battle Creek, MI",other,5,4025,0,3861.0,,,config default,,,,,,,,,0
+13020,"Bay City, MI",other,1,324,0,2749.0,,,config default,,,,,,,,,0
+13100,"Beatrice, NE",other,1,243,0,1719.0,,,config default,,,,,,,,,0
+13140,"Beaumont-Port Arthur, TX",other,3,1564,0,9283.0,,,config default,,,,,,,,,0
+13220,"Beckley, WV",other,1,1170,0,2577.0,,,config default,,,,,,,,,0
+13260,"Bedford, IN",other,1,487,0,0.0,,,config default,,,,,,,,,0
+13380,"Bellingham, WA",other,10,1533,0,9944.0,,,config default,,,,,,,,,0
+13460,"Bend, OR",other,1,613,0,7535.0,,,config default,,,,,,,,,0
+13740,"Billings, MT",other,8,4703,0,17753.0,,,config default,,,,,,,,,0
+13780,"Binghamton, NY",other,8,3007,0,10437.0,,,config default,,,,,,,,,0
+13820,"Birmingham, AL",secondary,121,71920,16,30801.0,70.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/birmingham-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/birmingham-parking,$8 to $18,,,0
+13860,"Bishop, CA",other,1,87,0,1302.0,,,config default,,,,,,,,,0
+13900,"Bismarck, ND",other,2,829,0,13625.0,,,config default,,,,,,,,,0
+13980,"Blacksburg-Christiansburg-Radford, VA",other,7,2129,0,1900.0,,,config default,,,,,,,,,0
+14010,"Bloomington, IL",other,8,5075,0,5741.0,,,config default,,,,,,,,,0
+14020,"Bloomington, IN",other,17,6948,0,20879.0,,,config default,,,,,,,,,0
+14260,"Boise City, ID",secondary,30,19653,4,31701.0,100.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/boise-id-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/boise-id-parking,,,,0
+14380,"Boone, NC",other,3,1660,0,6395.0,,,config default,,,,,,,,,0
+14460,"Boston-Cambridge-Newton, MA-NH",gateway,395,223137,39,74014.0,450.0,40.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/boston-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/boston-parking,$19 to $35,255.0,530.0,0
+14500,"Boulder, CO",other,27,8213,0,13536.0,,,config default,,,,,,,,,0
+14540,"Bowling Green, KY",other,6,2662,0,5715.0,,,config default,,,,,,,,,0
+14580,"Bozeman, MT",other,3,2108,0,7898.0,,,config default,,,,,,,,,0
+14660,"Brainerd, MN",other,1,116,0,1194.0,,,config default,,,,,,,,,0
+14700,"Branson, MO",other,7,2506,0,2722.0,,,config default,,,,,,,,,0
+14710,"Brattleboro, VT",other,3,1741,0,2865.0,,,config default,,,,,,,,,0
+14720,"Breckenridge, CO",other,6,2203,0,7296.0,,,config default,,,,,,,,,0
+14740,"Bremerton-Silverdale-Port Orchard, WA",other,17,2846,0,2877.0,,,config default,,,,,,,,,0
+14860,"Bridgeport-Stamford-Danbury, CT",secondary,102,51605,0,20521.0,150.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/stamford-parking,"Unreserved monthly and all-day transient in the CBD core. Kept above SpotHero's Stamford commuter range ($5 to $7), which is pre-booked and below drive-up rates.",,,https://spothero.com/city/stamford-parking,$5 to $7,,,0
+14940,"Brigham City, UT-ID",other,2,0,0,1493.0,,,config default,,,,,,,,,0
+15180,"Brownsville-Harlingen, TX",other,5,2518,0,3899.0,,,config default,,,,,,,,,0
+15220,"Brownwood, TX",other,2,1861,0,198.0,,,config default,,,,,,,,,0
+15380,"Buffalo-Cheektowaga, NY",secondary,37,30537,7,33220.0,100.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/buffalo-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/buffalo-parking,$6 to $12,,,0
+15460,"Burlington, IA-IL",other,2,702,0,3893.0,,,config default,,,,,,,,,0
+15540,"Burlington-South Burlington, VT",other,16,8037,0,15343.0,,,config default,,,,,,,,,0
+15580,"Butte-Silver Bow, MT",other,3,524,0,5044.0,,,config default,,,,,,,,,0
+15660,"Calhoun, GA",other,2,228,0,1205.0,,,config default,,,,,,,,,0
+15940,"Canton-Massillon, OH",other,7,3548,0,6747.0,,,config default,,,,,,,,,0
+15980,"Cape Coral-Fort Myers, FL",other,17,11391,0,18251.0,,,config default,,,,,,,,,0
+16020,"Cape Girardeau, MO-IL",other,7,3315,0,6678.0,,,config default,,,,,,,,,0
+16060,"Carbondale, IL",other,2,910,0,3633.0,,,config default,,,,,,,,,0
+16180,"Carson City, NV",other,2,751,0,5698.0,,,config default,,,,,,,,,0
+16220,"Casper, WY",other,2,363,0,5308.0,,,config default,,,,,,,,,0
+15860,"Cañon City, CO",other,1,234,0,1027.0,,,config default,,,,,,,,,0
+16260,"Cedar City, UT",other,1,577,0,5233.0,,,config default,,,,,,,,,0
+16300,"Cedar Rapids, IA",other,17,7395,0,15645.0,,,config default,,,,,,,,,0
+16540,"Chambersburg, PA",other,1,169,0,3010.0,,,config default,,,,,,,,,0
+16580,"Champaign-Urbana, IL",other,12,5805,0,11880.0,,,config default,,,,,,,,,0
+16620,"Charleston, WV",other,30,18248,0,16061.0,,,config default,,,,,,,,,0
+16700,"Charleston-North Charleston, SC",other,55,27665,0,18623.0,,,config default,,,,,,,,,0
+16740,"Charlotte-Concord-Gastonia, NC-SC",major,305,193242,29,56191.0,130.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/charlotte-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/charlotte-parking,$12 to $22,,,0
+16820,"Charlottesville, VA",other,27,10388,0,24835.0,,,config default,,,,,,,,,0
+16860,"Chattanooga, TN-GA",other,29,13549,0,24177.0,,,config default,,,,,,,,,0
+16940,"Cheyenne, WY",other,3,1330,0,12109.0,,,config default,,,,,,,,,0
+16980,"Chicago-Naperville-Elgin, IL-IN",gateway,670,394114,80,184958.0,320.0,35.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/chicago-parking,Unreserved monthly and all-day transient in the CBD core.,Chicago 30.25%,Chicago 30.25% (https://www.chicago.gov/city/en/depts/fin/supp_info/revenue/tax_list/parking_tax.html),https://spothero.com/city/chicago-parking,$12 to $22,190.0,300.0,2
+17020,"Chico, CA",other,4,2040,0,6746.0,,,config default,,,,,,,,,0
+17140,"Cincinnati, OH-KY-IN",secondary,188,102947,23,42912.0,140.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/cincinnati-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/cincinnati-parking,$7 to $17,,,0
+17220,"Clarksburg, WV",other,1,420,0,2991.0,,,config default,,,,,,,,,0
+17300,"Clarksville, TN-KY",other,6,1910,0,4529.0,,,config default,,,,,,,,,0
+17410,"Cleveland, OH",secondary,143,89683,40,62216.0,120.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/cleveland-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/cleveland-parking,$9 to $25,,,0
+17660,"Coeur d'Alene, ID",other,5,2220,0,9134.0,,,config default,,,,,,,,,0
+17780,"College Station-Bryan, TX",other,19,14272,0,2785.0,,,config default,,,,,,,,,0
+17820,"Colorado Springs, CO",other,32,13772,0,15439.0,,,config default,,,,,,,,,0
+17860,"Columbia, MO",other,17,10878,0,25100.0,,,config default,,,,,,,,,0
+17900,"Columbia, SC",other,34,21326,3,28950.0,70.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/columbia-sc-parking,Unreserved monthly and all-day transient in the CBD core. Daily raised from $8 to $10 after the SpotHero cross-check (commuter $10 to $22).,,,https://spothero.com/city/columbia-sc-parking,$10 to $22,,,0
+17980,"Columbus, GA-AL",other,16,11531,0,8863.0,,,config default,,,,,,,,,0
+18020,"Columbus, IN",other,2,1164,0,13876.0,,,config default,,,,,,,,,0
+18140,"Columbus, OH",secondary,139,91430,24,53335.0,140.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/columbus-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/columbus-parking,$6 to $15,,,0
+18180,"Concord, NH",other,8,3291,0,8111.0,,,config default,,,,,,,,,0
+18340,"Corbin, KY",other,1,493,0,1757.0,,,config default,,,,,,,,,0
+18500,"Corning, NY",other,3,3715,0,6694.0,,,config default,,,,,,,,,0
+18580,"Corpus Christi, TX",other,21,16335,0,17507.0,,,config default,,,,,,,,,0
+18700,"Corvallis, OR",other,2,162,0,5482.0,,,config default,,,,,,,,,0
+18880,"Crestview-Fort Walton Beach-Destin, FL",other,4,1710,0,3798.0,,,config default,,,,,,,,,0
+18900,"Crossville, TN",other,2,420,0,1962.0,,,config default,,,,,,,,,0
+19060,"Cumberland, MD-WV",other,3,1539,0,3692.0,,,config default,,,,,,,,,0
+19100,"Dallas-Fort Worth-Arlington, TX",major,925,583900,53,37502.0,130.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/dallas-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/dallas-parking,$6 to $15,,,1
+19140,"Dalton, GA",other,5,1676,0,6605.0,,,config default,,,,,,,,,0
+19180,"Danville, IL",other,2,586,0,2578.0,,,config default,,,,,,,,,0
+19220,"Danville, KY",other,1,311,0,4498.0,,,config default,,,,,,,,,0
+19260,"Danville, VA",other,1,1366,0,94.0,,,config default,,,,,,,,,0
+19300,"Daphne-Fairhope-Foley, AL",other,10,3472,0,678.0,,,config default,,,,,,,,,0
+19340,"Davenport-Moline-Rock Island, IA-IL",other,12,7498,0,5792.0,,,config default,,,,,,,,,0
+19430,"Dayton-Kettering-Beavercreek, OH",other,31,21367,0,17519.0,,,config default,,,,,,,,,0
+19500,"Decatur, IL",other,2,2157,0,6307.0,,,config default,,,,,,,,,0
+19660,"Deltona-Daytona Beach-Ormond Beach, FL",other,52,9717,0,2596.0,,,config default,,,,,,,,,0
+19740,"Denver-Aurora-Centennial, CO",major,342,179594,29,31089.0,220.0,22.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/denver-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/denver-parking,$9 to $16,155.0,230.0,0
+19780,"Des Moines-West Des Moines, IA",secondary,41,24769,5,35482.0,80.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/des-moines-parking,"Unreserved monthly and all-day transient in the CBD core. Kept above SpotHero's commuter range ($5 to $6), which is pre-booked and below drive-up rates.",,,https://spothero.com/city/des-moines-parking,$5 to $6,,,1
+19820,"Detroit-Warren-Dearborn, MI",secondary,197,171390,26,52855.0,140.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/detroit-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/detroit-parking,$12 to $30,,,0
+19940,"Dixon, IL",other,3,1230,0,2067.0,,,config default,,,,,,,,,0
+20020,"Dothan, AL",other,2,1059,0,5296.0,,,config default,,,,,,,,,0
+20220,"Dubuque, IA",other,10,6066,0,7135.0,,,config default,,,,,,,,,0
+20260,"Duluth, MN-WI",other,23,9312,0,14177.0,,,config default,,,,,,,,,0
+20340,"Duncan, OK",other,1,0,0,0.0,,,config default,,,,,,,,,0
+20460,"Durant, OK",other,3,5534,0,574.0,,,config default,,,,,,,,,0
+20500,"Durham-Chapel Hill, NC",secondary,81,43376,4,39300.0,100.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",,Unreserved monthly and all-day transient in the CBD core.,,,,,,,0
+20580,"Eagle Pass, TX",other,1,1286,0,1774.0,,,config default,,,,,,,,,0
+20700,"East Stroudsburg, PA",other,4,1596,0,2728.0,,,config default,,,,,,,,,0
+20740,"Eau Claire, WI",other,7,2468,0,7659.0,,,config default,,,,,,,,,0
+20780,"Edwards, CO",other,12,4274,0,5848.0,,,config default,,,,,,,,,0
+21340,"El Paso, TX",other,27,14157,0,15034.0,,,config default,,,,,,,,,0
+21020,"Elizabeth City, NC",other,1,117,0,2364.0,,,config default,,,,,,,,,0
+21060,"Elizabethtown, KY",other,1,656,0,2459.0,,,config default,,,,,,,,,0
+21140,"Elkhart-Goshen, IN",other,3,1844,0,3421.0,,,config default,,,,,,,,,0
+21260,"Ellensburg, WA",other,1,0,0,0.0,,,config default,,,,,,,,,0
+21300,"Elmira, NY",other,2,2296,0,5243.0,,,config default,,,,,,,,,0
+21500,"Erie, PA",other,17,8762,0,18329.0,,,config default,,,,,,,,,0
+21660,"Eugene-Springfield, OR",other,21,5337,0,19253.0,,,config default,,,,,,,,,0
+21700,"Eureka-Arcata, CA",other,1,20,0,6143.0,,,config default,,,,,,,,,0
+21780,"Evansville, IN",other,11,5582,0,17079.0,,,config default,,,,,,,,,0
+21820,"Fairbanks-College, AK",other,2,919,0,7328.0,,,config default,,,,,,,,,0
+21900,"Fairmont, WV",other,3,989,0,1579.0,,,config default,,,,,,,,,0
+22020,"Fargo, ND-MN",other,13,4687,0,12933.0,,,config default,,,,,,,,,0
+22060,"Faribault-Northfield, MN",other,1,289,0,467.0,,,config default,,,,,,,,,0
+22180,"Fayetteville, NC",other,4,1228,0,7651.0,,,config default,,,,,,,,,0
+22220,"Fayetteville-Springdale-Rogers, AR",other,38,23843,0,5883.0,,,config default,,,,,,,,,0
+22260,"Fergus Falls, MN",other,4,249,0,3257.0,,,config default,,,,,,,,,0
+22300,"Findlay, OH",other,3,163,0,6755.0,,,config default,,,,,,,,,0
+22380,"Flagstaff, AZ",other,8,4564,0,4884.0,,,config default,,,,,,,,,0
+22420,"Flint, MI",other,11,6300,0,5744.0,,,config default,,,,,,,,,0
+22500,"Florence, SC",other,6,2186,0,12709.0,,,config default,,,,,,,,,0
+22520,"Florence-Muscle Shoals, AL",other,1,287,0,4439.0,,,config default,,,,,,,,,0
+22540,"Fond du Lac, WI",other,2,749,0,4210.0,,,config default,,,,,,,,,0
+22660,"Fort Collins-Loveland, CO",other,8,3647,0,13740.0,,,config default,,,,,,,,,0
+22700,"Fort Dodge, IA",other,1,358,0,1356.0,,,config default,,,,,,,,,0
+22900,"Fort Smith, AR-OK",other,3,614,0,4302.0,,,config default,,,,,,,,,0
+23060,"Fort Wayne, IN",other,17,10101,0,17932.0,,,config default,,,,,,,,,0
+23180,"Frankfort, KY",other,6,2908,0,8851.0,,,config default,,,,,,,,,0
+23300,"Freeport, IL",other,3,857,0,2674.0,,,config default,,,,,,,,,0
+23340,"Fremont, NE",other,1,148,0,1507.0,,,config default,,,,,,,,,0
+23420,"Fresno, CA",other,29,20461,0,24064.0,60.0,8.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",,Unreserved monthly and all-day transient in the CBD core.,,,,,,,0
+23540,"Gainesville, FL",other,27,12004,0,14125.0,,,config default,,,,,,,,,0
+23580,"Gainesville, GA",other,5,2639,0,15039.0,,,config default,,,,,,,,,0
+23820,"Gardnerville Ranchos, NV-CA",other,5,2574,0,4278.0,,,config default,,,,,,,,,0
+23900,"Gettysburg, PA",other,1,289,0,3409.0,,,config default,,,,,,,,,0
+23940,"Gillette, WY",other,3,402,0,2519.0,,,config default,,,,,,,,,0
+24020,"Glens Falls, NY",other,2,790,0,7825.0,,,config default,,,,,,,,,0
+24220,"Grand Forks, ND-MN",other,7,1896,0,3254.0,,,config default,,,,,,,,,0
+24260,"Grand Island, NE",other,2,444,0,3196.0,,,config default,,,,,,,,,0
+24300,"Grand Junction, CO",other,8,1653,0,4465.0,,,config default,,,,,,,,,0
+24340,"Grand Rapids-Wyoming-Kentwood, MI",secondary,48,27455,7,37862.0,100.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/grand-rapids-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/grand-rapids-parking,$11 to $55,,,0
+24500,"Great Falls, MT",other,3,961,0,5098.0,,,config default,,,,,,,,,0
+24540,"Greeley, CO",other,2,984,0,4128.0,,,config default,,,,,,,,,0
+24580,"Green Bay, WI",other,8,5281,0,10216.0,,,config default,,,,,,,,,0
+24640,"Greenfield, MA",other,1,169,0,3541.0,,,config default,,,,,,,,,0
+24660,"Greensboro-High Point, NC",other,38,19477,0,17943.0,,,config default,,,,,,,,,0
+24780,"Greenville, NC",other,5,2451,0,16950.0,,,config default,,,,,,,,,0
+24860,"Greenville-Anderson-Greer, SC",other,48,25264,0,21682.0,,,config default,,,,,,,,,0
+25060,"Gulfport-Biloxi, MS",other,19,14263,0,7567.0,,,config default,,,,,,,,,0
+25180,"Hagerstown-Martinsburg, MD-WV",other,3,825,0,4379.0,,,config default,,,,,,,,,0
+25220,"Hammond, LA",other,1,585,0,1552.0,,,config default,,,,,,,,,0
+25420,"Harrisburg-Carlisle, PA",other,23,17458,3,31347.0,120.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/harrisburg-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/harrisburg-parking,$9 to $14,,,0
+25500,"Harrisonburg, VA",other,3,2121,0,7842.0,,,config default,,,,,,,,,0
+25540,"Hartford-West Hartford-East Hartford, CT",secondary,82,50004,10,41063.0,120.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/hartford-parking,Unreserved monthly and all-day transient in the CBD core. Daily raised from $12 to $15 after the SpotHero cross-check (commuter $14 to $20).,,,https://spothero.com/city/hartford-parking,$14 to $20,,,0
+25620,"Hattiesburg, MS",other,4,2941,0,5315.0,,,config default,,,,,,,,,0
+25720,"Heber, UT",other,9,620,0,4459.0,,,config default,,,,,,,,,0
+25740,"Helena, MT",other,10,2596,0,8830.0,,,config default,,,,,,,,,0
+25850,"Hermitage, PA",other,2,480,0,2912.0,,,config default,,,,,,,,,0
+25860,"Hickory-Lenoir-Morganton, NC",other,9,5628,0,5052.0,,,config default,,,,,,,,,0
+25900,"Hilo-Kailua, HI",other,4,342,0,8378.0,,,config default,,,,,,,,,0
+25940,"Hilton Head Island-Bluffton-Port Royal, SC",other,4,613,0,67.0,,,config default,,,,,,,,,0
+26090,"Holland, MI",other,1,1228,0,1255.0,,,config default,,,,,,,,,0
+26220,"Hood River, OR",other,1,470,0,2088.0,,,config default,,,,,,,,,0
+26300,"Hot Springs, AR",other,4,1302,0,3191.0,,,config default,,,,,,,,,0
+26340,"Houghton, MI",other,4,401,0,1279.0,,,config default,,,,,,,,,0
+26420,"Houston-Pasadena-The Woodlands, TX",major,757,549236,57,50906.0,175.0,20.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/houston-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/houston-parking,$9 to $20,,,0
+26460,"Hudson, NY",other,1,285,0,2418.0,,,config default,,,,,,,,,0
+26580,"Huntington-Ashland, WV-KY-OH",other,16,5131,0,6336.0,,,config default,,,,,,,,,0
+26620,"Huntsville, AL",other,32,28037,0,18281.0,,,config default,,,,,,,,,0
+26660,"Huntsville, TX",other,2,968,0,3800.0,,,config default,,,,,,,,,0
+26740,"Hutchinson, KS",other,2,590,0,3528.0,,,config default,,,,,,,,,0
+26820,"Idaho Falls, ID",other,2,466,0,9508.0,,,config default,,,,,,,,,0
+26860,"Indiana, PA",other,2,834,0,5003.0,,,config default,,,,,,,,,0
+26900,"Indianapolis-Carmel-Greenwood, IN",secondary,123,68427,25,66517.0,150.0,20.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/indianapolis-parking,Unreserved monthly and all-day transient in the CBD core. Daily raised from $18 to $20 after the SpotHero cross-check (commuter $19 to $40).,,,https://spothero.com/city/indianapolis-parking,$19 to $40,95.0,80.0,1
+26980,"Iowa City, IA",other,32,13517,0,20500.0,70.0,8.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",,Unreserved monthly and all-day transient in the CBD core.,,,,,,,0
+27060,"Ithaca, NY",other,5,2383,0,5603.0,,,config default,,,,,,,,,0
+27100,"Jackson, MI",other,3,1300,0,10846.0,,,config default,,,,,,,,,0
+27140,"Jackson, MS",other,20,11452,0,20496.0,,,config default,,,,,,,,,0
+27220,"Jackson, WY-ID",other,1,202,0,6875.0,,,config default,,,,,,,,,0
+27260,"Jacksonville, FL",secondary,88,59879,2,23752.0,90.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/jacksonville-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/jacksonville-parking,$9 to $15,,,0
+27340,"Jacksonville, NC",other,5,4387,0,827.0,,,config default,,,,,,,,,0
+27420,"Jamestown, ND",other,2,280,0,2283.0,,,config default,,,,,,,,,0
+27460,"Jamestown-Dunkirk, NY",other,2,541,0,3819.0,,,config default,,,,,,,,,0
+27500,"Janesville-Beloit, WI",other,1,221,0,4470.0,,,config default,,,,,,,,,0
+27540,"Jasper, IN",other,1,351,0,3177.0,,,config default,,,,,,,,,0
+27620,"Jefferson City, MO",other,3,893,0,11100.0,,,config default,,,,,,,,,0
+27600,"Jefferson, GA",other,1,329,0,359.0,,,config default,,,,,,,,,0
+27740,"Johnson City, TN",other,4,2500,0,8430.0,,,config default,,,,,,,,,0
+27780,"Johnstown, PA",other,7,2484,0,3642.0,,,config default,,,,,,,,,0
+27860,"Jonesboro, AR",other,4,1272,0,6218.0,,,config default,,,,,,,,,0
+27900,"Joplin, MO-KS",other,1,334,0,3658.0,,,config default,,,,,,,,,0
+27940,"Juneau, AK",other,6,1010,0,6327.0,,,config default,,,,,,,,,0
+27980,"Kahului-Wailuku, HI",other,23,15002,0,4004.0,,,config default,,,,,,,,,0
+28020,"Kalamazoo-Portage, MI",other,13,6780,0,15559.0,,,config default,,,,,,,,,0
+28060,"Kalispell, MT",other,1,268,0,1986.0,,,config default,,,,,,,,,0
+28100,"Kankakee, IL",other,2,1079,0,3759.0,,,config default,,,,,,,,,0
+28140,"Kansas City, MO-KS",secondary,190,107539,20,31440.0,90.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/kansas-city-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/kansas-city-parking,$9 to $15,,,0
+28180,"Kapaa, HI",other,3,392,0,614.0,,,config default,,,,,,,,,0
+28300,"Keene, NH",other,1,400,0,4352.0,,,config default,,,,,,,,,0
+28420,"Kennewick-Richland, WA",other,2,883,0,9606.0,,,config default,,,,,,,,,0
+28450,"Kenosha, WI",other,2,751,0,4873.0,,,config default,,,,,,,,,0
+28500,"Kerrville, TX",other,1,209,0,2965.0,,,config default,,,,,,,,,0
+28580,"Key West-Key Largo, FL",other,3,1278,0,6774.0,,,config default,,,,,,,,,0
+28660,"Killeen-Temple, TX",other,6,3971,0,3058.0,,,config default,,,,,,,,,0
+28700,"Kingsport-Bristol, TN-VA",other,4,1494,0,3853.0,,,config default,,,,,,,,,0
+28740,"Kingston, NY",other,10,1164,0,16.0,,,config default,,,,,,,,,0
+28880,"Kiryas Joel-Poughkeepsie-Newburgh, NY",other,23,12859,0,4919.0,,,config default,,,,,,,,,0
+28900,"Klamath Falls, OR",other,1,507,0,3027.0,,,config default,,,,,,,,,0
+28940,"Knoxville, TN",other,48,28512,0,26781.0,,,config default,,,,,,,,,0
+29020,"Kokomo, IN",other,3,1781,0,2996.0,,,config default,,,,,,,,,0
+29100,"La Crosse-Onalaska, WI-MN",other,13,6579,0,8118.0,,,config default,,,,,,,,,0
+29300,"LaGrange, GA-AL",other,2,634,0,4907.0,,,config default,,,,,,,,,0
+29060,"Laconia, NH",other,1,459,0,3621.0,,,config default,,,,,,,,,0
+29180,"Lafayette, LA",other,8,3789,0,6140.0,,,config default,,,,,,,,,0
+29200,"Lafayette-West Lafayette, IN",other,14,7689,0,4707.0,,,config default,,,,,,,,,0
+29340,"Lake Charles, LA",other,7,4163,0,5022.0,,,config default,,,,,,,,,0
+29420,"Lake Havasu City-Kingman, AZ",other,6,4040,0,1237.0,,,config default,,,,,,,,,0
+29460,"Lakeland-Winter Haven, FL",other,10,5372,0,10850.0,,,config default,,,,,,,,,0
+29540,"Lancaster, PA",other,17,6035,0,18268.0,,,config default,,,,,,,,,0
+29620,"Lansing-East Lansing, MI",other,31,13286,0,19470.0,70.0,8.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",,Unreserved monthly and all-day transient in the CBD core.,,,,,,,0
+29660,"Laramie, WY",other,2,914,0,4757.0,,,config default,,,,,,,,,0
+29700,"Laredo, TX",other,11,4017,0,8348.0,,,config default,,,,,,,,,0
+29740,"Las Cruces, NM",other,1,466,0,3068.0,,,config default,,,,,,,,,0
+29820,"Las Vegas-Henderson-North Las Vegas, NV",secondary,228,246688,33,35269.0,90.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/las-vegas-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/las-vegas-parking,$13 to $23,,45.0,0
+29940,"Lawrence, KS",other,6,3002,0,10254.0,,,config default,,,,,,,,,0
+30150,"Lebanon-Claremont, NH-VT",other,8,2064,0,5846.0,,,config default,,,,,,,,,0
+30300,"Lewiston, ID-WA",other,1,305,0,3266.0,,,config default,,,,,,,,,0
+30340,"Lewiston-Auburn, ME",other,6,2392,0,8087.0,,,config default,,,,,,,,,0
+30500,"Lexington Park, MD",other,2,840,0,546.0,,,config default,,,,,,,,,0
+30460,"Lexington-Fayette, KY",other,30,19908,0,17656.0,80.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/lexington-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/lexington-parking,$9 to $13,,,0
+30620,"Lima, OH",other,2,1109,0,6231.0,,,config default,,,,,,,,,0
+30700,"Lincoln, NE",other,34,20024,0,23200.0,,,config default,,,,,,,,,0
+30780,"Little Rock-North Little Rock-Conway, AR",other,29,17980,0,25174.0,,,config default,,,,,,,,,0
+30860,"Logan, UT-ID",other,6,2415,0,3905.0,,,config default,,,,,,,,,0
+30900,"Logansport, IN",other,1,791,0,1398.0,,,config default,,,,,,,,,0
+30980,"Longview, TX",other,2,1086,0,5060.0,,,config default,,,,,,,,,0
+31020,"Longview-Kelso, WA",other,1,641,0,5800.0,,,config default,,,,,,,,,0
+31060,"Los Alamos, NM",other,2,469,0,0.0,,,config default,,,,,,,,,0
+31080,"Los Angeles-Long Beach-Anaheim, CA",gateway,1532,897622,106,41704.0,220.0,20.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/los-angeles-parking,Unreserved monthly and all-day transient in the CBD core.,Los Angeles 10%,Los Angeles 10% (https://www.calstatela.edu/parking/parking-occupancy-tax-faq),https://spothero.com/city/los-angeles-parking,$10 to $20,,,0
+31140,"Louisville/Jefferson County, KY-IN",secondary,74,43543,25,44010.0,90.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/louisville-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/louisville-parking,$8 to $24,,,2
+31180,"Lubbock, TX",other,18,8424,0,21158.0,,,config default,,,,,,,,,0
+31300,"Lumberton, NC",other,1,314,0,2800.0,,,config default,,,,,,,,,0
+31340,"Lynchburg, VA",other,12,5879,0,6703.0,,,config default,,,,,,,,,0
+31420,"Macon-Bibb County, GA",other,12,5724,0,12966.0,,,config default,,,,,,,,,0
+31500,"Madison, IN",other,1,227,0,1593.0,,,config default,,,,,,,,,0
+31540,"Madison, WI",secondary,109,33955,4,33222.0,120.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",,Unreserved monthly and all-day transient in the CBD core.,,,,,,,0
+31700,"Manchester-Nashua, NH",other,22,9386,0,19265.0,,,config default,,,,,,,,,0
+31740,"Manhattan, KS",other,5,3052,0,3322.0,,,config default,,,,,,,,,0
+31860,"Mankato, MN",other,5,1591,0,6547.0,,,config default,,,,,,,,,0
+31900,"Mansfield, OH",other,1,522,0,2450.0,,,config default,,,,,,,,,0
+31930,"Marietta, OH",other,1,555,0,1978.0,,,config default,,,,,,,,,0
+32100,"Marquette, MI",other,2,1183,0,3011.0,,,config default,,,,,,,,,0
+32380,"Mason City, IA",other,1,0,0,2923.0,,,config default,,,,,,,,,0
+32580,"McAllen-Edinburg-Mission, TX",other,7,4497,0,9504.0,,,config default,,,,,,,,,0
+32620,"McComb, MS",other,1,421,0,2771.0,,,config default,,,,,,,,,0
+32740,"Meadville, PA",other,1,176,0,4857.0,,,config default,,,,,,,,,0
+32780,"Medford, OR",other,9,2714,0,6178.0,,,config default,,,,,,,,,0
+32820,"Memphis, TN-MS-AR",secondary,72,54995,14,31876.0,80.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/memphis-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/memphis-parking,$7 to $30,,,1
+32860,"Menomonie, WI",other,2,204,0,2550.0,,,config default,,,,,,,,,0
+32900,"Merced, CA",other,2,642,0,8043.0,,,config default,,,,,,,,,0
+32940,"Meridian, MS",other,1,294,0,8038.0,,,config default,,,,,,,,,0
+33100,"Miami-Fort Lauderdale-West Palm Beach, FL",major,531,354930,42,27836.0,175.0,20.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/miami-parking,Unreserved monthly and all-day transient in the CBD core.,Miami 15%,Miami 15% (https://flsenate.gov/Laws/Statutes/2021/0166.271),https://spothero.com/city/miami-parking,$15 to $30,,,0
+33140,"Michigan City-La Porte, IN",other,2,1034,0,3267.0,,,config default,,,,,,,,,0
+33220,"Midland, MI",other,2,748,0,4708.0,,,config default,,,,,,,,,0
+33260,"Midland, TX",other,6,2897,0,15844.0,,,config default,,,,,,,,,0
+33300,"Milledgeville, GA",other,1,515,0,3147.0,,,config default,,,,,,,,,0
+33340,"Milwaukee-Waukesha, WI",secondary,139,83484,30,45967.0,140.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/milwaukee-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/milwaukee-parking,$8 to $19,115.0,125.0,0
+33460,"Minneapolis-St. Paul-Bloomington, MN-WI",major,408,258596,48,45863.0,230.0,20.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/minneapolis-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/minneapolis-parking,$9 to $18,200.0,140.0,2
+33500,"Minot, ND",other,1,251,0,7106.0,,,config default,,,,,,,,,0
+33540,"Missoula, MT",other,6,1899,0,11134.0,,,config default,,,,,,,,,0
+33660,"Mobile, AL",other,14,6853,0,11304.0,,,config default,,,,,,,,,0
+33700,"Modesto, CA",other,7,3566,0,8927.0,,,config default,,,,,,,,,0
+33740,"Monroe, LA",other,4,2304,0,9376.0,,,config default,,,,,,,,,0
+33860,"Montgomery, AL",other,19,10566,0,14301.0,,,config default,,,,,,,,,0
+34060,"Morgantown, WV",other,15,4950,0,18920.0,,,config default,,,,,,,,,0
+34100,"Morristown, TN",other,1,33,0,4091.0,,,config default,,,,,,,,,0
+34340,"Mount Airy, NC",other,1,523,0,1134.0,,,config default,,,,,,,,,0
+34380,"Mount Pleasant, MI",other,1,2239,0,23.0,,,config default,,,,,,,,,0
+34500,"Mount Vernon, IL",other,1,42,0,1973.0,,,config default,,,,,,,,,0
+34540,"Mount Vernon, OH",other,2,294,0,843.0,,,config default,,,,,,,,,0
+34260,"Mountain Home, AR",other,1,370,0,2535.0,,,config default,,,,,,,,,0
+34620,"Muncie, IN",other,5,2208,0,7064.0,,,config default,,,,,,,,,0
+34740,"Muskegon-Norton Shores, MI",other,1,300,0,3237.0,,,config default,,,,,,,,,0
+34780,"Muskogee, OK",other,4,539,0,4545.0,,,config default,,,,,,,,,0
+34820,"Myrtle Beach-Conway-North Myrtle Beach, SC",other,46,13840,0,3253.0,,,config default,,,,,,,,,0
+34860,"Nacogdoches, TX",other,4,2173,0,4662.0,,,config default,,,,,,,,,0
+34900,"Napa, CA",other,4,1355,0,7618.0,,,config default,,,,,,,,,0
+34940,"Naples-Marco Island, FL",other,32,16946,0,5481.0,,,config default,,,,,,,,,0
+34980,"Nashville-Davidson--Murfreesboro--Franklin, TN",major,164,89241,35,55643.0,190.0,25.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/nashville-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/nashville-parking,$14 to $23,,,0
+35020,"Natchez, MS-LA",other,1,289,0,1835.0,,,config default,,,,,,,,,0
+35060,"Natchitoches, LA",other,1,391,0,1992.0,,,config default,,,,,,,,,0
+35300,"New Haven, CT",secondary,53,26953,2,42310.0,150.0,20.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/new-haven-parking,Unreserved monthly and all-day transient in the CBD core. Daily raised from $15 to $20 after the SpotHero cross-check (commuter $18 to $26).,,,https://spothero.com/city/new-haven-parking,$18 to $26,,,0
+35380,"New Orleans-Metairie, LA",secondary,71,59213,18,41906.0,180.0,25.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/new-orleans-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/new-orleans-parking,$10 to $19,,199.0,0
+35620,"New York-Newark-Jersey City, NY-NJ",gateway,952,455156,108,142240.0,575.0,55.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/nyc-parking,Unreserved monthly and all-day transient in the CBD core. Monthly lowered from $650 to $575 after the SpotHero cross-check (NYC average $570; featured Midtown valet garages $375 to $700). Daily kept at $55: posted drive-up at Arkview's Times Square garage runs $38 to $75.,Manhattan 18.375%; Other NYC boroughs 10.375%,Manhattan 18.375% (https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/parking-nyc.htm); Other NYC boroughs 10.375% (https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/parking-nyc.htm),https://spothero.com/city/nyc-parking,$19 to $35,570.0,449.0,6
+35440,"Newport, OR",other,4,1286,0,2932.0,,,config default,,,,,,,,,0
+35840,"North Port-Bradenton-Sarasota, FL",other,27,13087,0,13840.0,,,config default,,,,,,,,,0
+35980,"Norwich-New London-Willimantic, CT",other,19,18437,0,6586.0,,,config default,,,,,,,,,0
+36100,"Ocala, FL",other,5,2577,0,12471.0,,,config default,,,,,,,,,0
+36180,"Ocean Pines, MD",other,10,3072,0,880.0,,,config default,,,,,,,,,0
+36220,"Odessa, TX",other,2,1350,0,7760.0,,,config default,,,,,,,,,0
+36260,"Ogden, UT",other,18,7916,0,15321.0,,,config default,,,,,,,,,0
+36420,"Oklahoma City, OK",secondary,68,45412,13,31082.0,70.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/oklahoma-city-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/oklahoma-city-parking,$8 to $18,,,0
+36460,"Olean, NY",other,1,1076,0,681.0,,,config default,,,,,,,,,0
+36500,"Olympia-Lacey-Tumwater, WA",other,4,3654,0,7522.0,,,config default,,,,,,,,,0
+36540,"Omaha, NE-IA",secondary,102,60349,0,21640.0,80.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/omaha-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/omaha-parking,$7 to $30,,,0
+36580,"Oneonta, NY",other,1,0,0,0.0,,,config default,,,,,,,,,0
+36620,"Ontario, OR-ID",other,1,275,0,1674.0,,,config default,,,,,,,,,0
+36660,"Opelousas, LA",other,1,304,0,1492.0,,,config default,,,,,,,,,0
+36740,"Orlando-Kissimmee-Sanford, FL",secondary,235,198317,20,48163.0,110.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/orlando-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/orlando-parking,$12 to $20,,,0
+36780,"Oshkosh-Neenah, WI",other,10,4083,0,5700.0,,,config default,,,,,,,,,0
+36837,"Ottawa, IL",other,2,675,0,1803.0,,,config default,,,,,,,,,0
+36900,"Ottumwa, IA",other,2,965,0,1935.0,,,config default,,,,,,,,,0
+36980,"Owensboro, KY",other,5,1612,0,5837.0,,,config default,,,,,,,,,0
+37020,"Owosso, MI",other,1,0,0,0.0,,,config default,,,,,,,,,0
+37060,"Oxford, MS",other,3,2499,0,4549.0,,,config default,,,,,,,,,0
+37100,"Oxnard-Thousand Oaks-Ventura, CA",other,26,12554,0,10339.0,,,config default,,,,,,,,,0
+37340,"Palm Bay-Melbourne-Titusville, FL",other,16,8792,0,3622.0,,,config default,,,,,,,,,0
+37460,"Panama City-Panama City Beach, FL",other,11,5495,0,2417.0,,,config default,,,,,,,,,0
+37620,"Parkersburg-Vienna, WV",other,2,692,0,7652.0,,,config default,,,,,,,,,0
+37860,"Pensacola-Ferry Pass-Brent, FL",other,16,8214,0,18387.0,,,config default,,,,,,,,,0
+37900,"Peoria, IL",other,19,9861,0,20239.0,,,config default,,,,,,,,,0
+37950,"Petoskey, MI",other,1,1872,0,593.0,,,config default,,,,,,,,,0
+37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",major,321,178667,68,132382.0,300.0,28.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/philadelphia-parking,Unreserved monthly and all-day transient in the CBD core.,Philadelphia 22.5%,Philadelphia 22.5% (https://www.phila.gov/services/payments-assistance-taxes/business-taxes/parking-tax),https://spothero.com/city/philadelphia-parking,$18 to $35,275.0,275.0,1
+38060,"Phoenix-Mesa-Chandler, AZ",major,388,304640,19,33852.0,100.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/phoenix-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/phoenix-parking,$9 to $24,,,0
+38210,"Pikeville, KY",other,2,1186,0,2381.0,,,config default,,,,,,,,,0
+38220,"Pine Bluff, AR",other,1,233,0,1489.0,,,config default,,,,,,,,,0
+38240,"Pinehurst-Southern Pines, NC",other,2,728,0,9312.0,,,config default,,,,,,,,,0
+38300,"Pittsburgh, PA",major,148,74083,14,77607.0,260.0,22.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/pittsburgh-parking,Unreserved monthly and all-day transient in the CBD core.,Pittsburgh 37.5%,Pittsburgh 37.5% (https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/2026-pt-tax-form.pdf),https://spothero.com/city/pittsburgh-parking,$12 to $25,265.0,275.0,0
+38340,"Pittsfield, MA",other,6,3214,0,6482.0,,,config default,,,,,,,,,0
+38460,"Plattsburgh, NY",other,1,279,0,3473.0,,,config default,,,,,,,,,0
+38540,"Pocatello, ID",other,1,809,0,3044.0,,,config default,,,,,,,,,0
+38740,"Poplar Bluff, MO",other,1,293,0,1314.0,,,config default,,,,,,,,,0
+38820,"Port Angeles, WA",other,2,90,0,3211.0,,,config default,,,,,,,,,0
+38940,"Port St. Lucie, FL",other,7,2213,0,4290.0,,,config default,,,,,,,,,0
+38860,"Portland-South Portland, ME",other,29,14534,0,23821.0,,,config default,,,,,,,,,0
+38900,"Portland-Vancouver-Hillsboro, OR-WA",major,216,76788,24,59603.0,220.0,20.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/portland-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/portland-parking,$9 to $16,,,0
+39020,"Portsmouth, OH",other,2,763,0,2853.0,,,config default,,,,,,,,,0
+39060,"Pottsville, PA",other,2,626,0,4809.0,,,config default,,,,,,,,,0
+39150,"Prescott Valley-Prescott, AZ",other,3,1616,0,5694.0,,,config default,,,,,,,,,0
+39300,"Providence-Warwick, RI-MA",secondary,62,33339,11,28160.0,140.0,18.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/providence-parking,Unreserved monthly and all-day transient in the CBD core. Daily raised from $15 to $18 after the SpotHero cross-check (commuter $18 to $25).,,,https://spothero.com/city/providence-parking,$18 to $25,,,0
+39340,"Provo-Orem-Lehi, UT",other,30,13622,0,7218.0,,,config default,,,,,,,,,0
+39380,"Pueblo, CO",other,5,2200,0,10056.0,,,config default,,,,,,,,,0
+39420,"Pullman, WA",other,1,0,0,642.0,,,config default,,,,,,,,,0
+39460,"Punta Gorda, FL",other,2,785,0,3833.0,,,config default,,,,,,,,,0
+39540,"Racine-Mount Pleasant, WI",other,8,3119,0,5309.0,,,config default,,,,,,,,,0
+39580,"Raleigh-Cary, NC",secondary,184,93278,17,33967.0,110.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/raleigh-parking,Unreserved monthly and all-day transient in the CBD core. Daily raised from $12 to $15 after the SpotHero cross-check (commuter $14 to $23).,,,https://spothero.com/city/raleigh-parking,$14 to $23,,,0
+39660,"Rapid City, SD",other,4,2255,0,7342.0,,,config default,,,,,,,,,0
+39740,"Reading, PA",other,14,7669,0,9454.0,,,config default,,,,,,,,,0
+39860,"Red Wing, MN",other,3,557,0,3872.0,,,config default,,,,,,,,,0
+39820,"Redding, CA",other,4,1362,0,6649.0,,,config default,,,,,,,,,0
+39900,"Reno, NV",other,98,29593,0,10295.0,,,config default,,,,,,,,,0
+39940,"Rexburg, ID",other,1,374,0,6004.0,,,config default,,,,,,,,,0
+39980,"Richmond, IN",other,1,346,0,3306.0,,,config default,,,,,,,,,0
+40060,"Richmond, VA",secondary,111,62815,29,56094.0,100.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/richmond-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/richmond-parking,$8 to $18,,,0
+40080,"Richmond-Berea, KY",other,1,367,0,3996.0,,,config default,,,,,,,,,0
+40090,"Rifle, CO",other,6,1292,0,6922.0,,,config default,,,,,,,,,0
+40140,"Riverside-San Bernardino-Ontario, CA",other,122,80539,2,18428.0,,,config default,,,,,,,,,0
+40220,"Roanoke, VA",other,18,9616,0,22673.0,,,config default,,,,,,,,,0
+40300,"Rochelle, IL",other,1,155,0,714.0,,,config default,,,,,,,,,0
+40340,"Rochester, MN",secondary,14,6303,0,41956.0,100.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",,Unreserved monthly and all-day transient in the CBD core.,,,,,,,0
+40380,"Rochester, NY",secondary,25,21186,2,33516.0,80.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",,Unreserved monthly and all-day transient in the CBD core.,,,,,,,0
+40420,"Rockford, IL",other,5,2754,0,9768.0,,,config default,,,,,,,,,0
+40580,"Rocky Mount, NC",other,1,965,0,478.0,,,config default,,,,,,,,,0
+40660,"Rome, GA",other,4,1387,0,5977.0,,,config default,,,,,,,,,0
+40700,"Roseburg, OR",other,1,226,0,2602.0,,,config default,,,,,,,,,0
+40740,"Roswell, NM",other,1,586,0,2982.0,,,config default,,,,,,,,,0
+40860,"Rutland, VT",other,1,0,0,3965.0,,,config default,,,,,,,,,0
+40900,"Sacramento-Roseville-Folsom, CA",major,99,70363,28,62270.0,160.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/sacramento-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/sacramento-parking,$8 to $20,140.0,185.0,0
+40980,"Saginaw, MI",other,2,796,0,2841.0,,,config default,,,,,,,,,0
+41420,"Salem, OR",other,22,7854,0,26190.0,60.0,8.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/salem-or-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/salem-or-parking,$3 to $6,,,0
+41460,"Salina, KS",other,1,467,0,3798.0,,,config default,,,,,,,,,0
+41500,"Salinas, CA",other,16,6505,0,6999.0,,,config default,,,,,,,,,0
+41540,"Salisbury, MD",other,3,1218,0,8779.0,,,config default,,,,,,,,,0
+41620,"Salt Lake City-Murray, UT",secondary,213,84406,22,39743.0,110.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/salt-lake-city-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/salt-lake-city-parking,$10 to $21,,,0
+41660,"San Angelo, TX",other,1,263,0,7524.0,,,config default,,,,,,,,,0
+41700,"San Antonio-New Braunfels, TX",secondary,114,92168,24,47338.0,110.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/san-antonio-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/san-antonio-parking,$15 to $38,,,0
+41740,"San Diego-Chula Vista-Carlsbad, CA",major,296,162862,23,26409.0,175.0,20.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/san-diego-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/san-diego-parking,$8 to $18,70.0,100.0,0
+41860,"San Francisco-Oakland-Fremont, CA",gateway,680,239585,56,70751.0,400.0,35.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/san-francisco-parking,Unreserved monthly and all-day transient in the CBD core.,San Francisco 25%; Oakland 20%,San Francisco 25% (https://sftreasurer.org/business/taxes-fees/parking-tax); Oakland 20% (https://www.oaklandca.gov/Business/For-Business-Owners/Business-Taxes/Parking-Lot-Owner-Tax),https://spothero.com/city/san-francisco-parking,$18 to $30,340.0,400.0,1
+41940,"San Jose-Sunnyvale-Santa Clara, CA",major,324,175734,8,26813.0,120.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/san-jose-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/san-jose-parking,$6 to $16,,,0
+42020,"San Luis Obispo-Paso Robles, CA",other,10,4539,0,8769.0,,,config default,,,,,,,,,0
+41760,"Sandpoint, ID",other,1,60,0,3426.0,,,config default,,,,,,,,,0
+41780,"Sandusky, OH",other,2,684,0,2122.0,,,config default,,,,,,,,,0
+42100,"Santa Cruz-Watsonville, CA",other,10,4690,0,8079.0,,,config default,,,,,,,,,0
+42140,"Santa Fe, NM",other,12,1529,0,11792.0,,,config default,,,,,,,,,0
+42200,"Santa Maria-Santa Barbara, CA",other,25,12076,0,18609.0,,,config default,,,,,,,,,0
+42220,"Santa Rosa-Petaluma, CA",other,17,10468,0,7122.0,,,config default,,,,,,,,,1
+42300,"Sault Ste. Marie, MI",other,1,431,0,3287.0,,,config default,,,,,,,,,0
+42340,"Savannah, GA",other,30,15031,0,22965.0,,,config default,,,,,,,,,0
+42380,"Sayre, PA",other,1,218,0,1600.0,,,config default,,,,,,,,,0
+42540,"Scranton--Wilkes-Barre, PA",other,30,10932,0,11112.0,,,config default,,,,,,,,,0
+42580,"Seaford, DE",other,1,284,0,4217.0,,,config default,,,,,,,,,0
+42660,"Seattle-Tacoma-Bellevue, WA",gateway,568,155777,54,109606.0,320.0,28.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/seattle-parking,Unreserved monthly and all-day transient in the CBD core.,Seattle 14.5%,Seattle 14.5% (https://www.seattle.gov/city-finance/business-taxes-and-licenses/seattle-taxes/commercial-parking-tax),https://spothero.com/city/seattle-parking,$11 to $23,220.0,300.0,0
+42680,"Sebastian-Vero Beach-West Vero Corridor, FL",other,2,986,0,4383.0,,,config default,,,,,,,,,0
+42700,"Sebring, FL",other,1,0,0,0.0,,,config default,,,,,,,,,0
+42900,"Seneca Falls, NY",other,1,946,0,2.0,,,config default,,,,,,,,,0
+42940,"Sevierville, TN",other,7,2924,0,3762.0,,,config default,,,,,,,,,0
+42980,"Seymour, IN",other,1,341,0,3115.0,,,config default,,,,,,,,,0
+43020,"Shawano, WI",other,1,846,0,334.0,,,config default,,,,,,,,,0
+43100,"Sheboygan, WI",other,3,203,0,5960.0,,,config default,,,,,,,,,0
+43300,"Sherman-Denison, TX",other,1,516,0,832.0,,,config default,,,,,,,,,0
+43320,"Show Low, AZ",other,5,520,0,1066.0,,,config default,,,,,,,,,0
+43340,"Shreveport-Bossier City, LA",other,11,10155,0,8276.0,,,config default,,,,,,,,,0
+43580,"Sioux City, IA-NE-SD",other,11,4557,0,8635.0,,,config default,,,,,,,,,0
+43620,"Sioux Falls, SD-MN",other,20,9767,0,13280.0,,,config default,,,,,,,,,0
+43640,"Slidell-Mandeville-Covington, LA",other,1,539,0,6124.0,,,config default,,,,,,,,,0
+43700,"Somerset, KY",other,1,559,0,2462.0,,,config default,,,,,,,,,0
+43760,"Sonora, CA",other,3,1827,0,631.0,,,config default,,,,,,,,,0
+43780,"South Bend-Mishawaka, IN-MI",other,14,8232,0,13374.0,,,config default,,,,,,,,,0
+43900,"Spartanburg, SC",other,12,9021,0,11236.0,,,config default,,,,,,,,,0
+43940,"Spearfish, SD",other,3,885,0,2135.0,,,config default,,,,,,,,,0
+44060,"Spokane-Spokane Valley, WA",other,30,15786,0,25626.0,,,config default,,,,,,,,,0
+44100,"Springfield, IL",other,15,7530,0,35506.0,60.0,8.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",,Unreserved monthly and all-day transient in the CBD core.,,,,,,,0
+44140,"Springfield, MA",other,17,17251,0,27596.0,80.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/springfield-massachusetts-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/springfield-massachusetts-parking,$10 to $11,,,0
+44180,"Springfield, MO",other,12,7158,0,14407.0,,,config default,,,,,,,,,0
+44220,"Springfield, OH",other,4,612,0,5764.0,,,config default,,,,,,,,,0
+41060,"St. Cloud, MN",other,10,4045,0,6454.0,,,config default,,,,,,,,,0
+41100,"St. George, UT",other,5,944,0,9456.0,,,config default,,,,,,,,,0
+41140,"St. Joseph, MO-KS",other,4,3083,0,3864.0,,,config default,,,,,,,,,0
+41180,"St. Louis, MO-IL",secondary,195,121287,16,35113.0,90.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/st-louis-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/st-louis-parking,$10 to $20,,,0
+41260,"St. Marys, PA",other,1,474,0,1520.0,,,config default,,,,,,,,,0
+44260,"Starkville, MS",other,3,1067,0,1534.0,,,config default,,,,,,,,,0
+44300,"State College, PA",other,14,7275,0,4794.0,,,config default,,,,,,,,,0
+44420,"Staunton-Stuarts Draft, VA",other,6,1439,0,2994.0,,,config default,,,,,,,,,0
+44460,"Steamboat Springs, CO",other,2,471,0,3175.0,,,config default,,,,,,,,,0
+44500,"Stephenville, TX",other,1,502,0,4184.0,,,config default,,,,,,,,,0
+44620,"Stevens Point-Plover, WI",other,3,1079,0,3224.0,,,config default,,,,,,,,,0
+44660,"Stillwater, OK",other,8,3728,0,12066.0,,,config default,,,,,,,,,0
+44700,"Stockton-Lodi, CA",other,5,2027,0,16593.0,,,config default,,,,,,,,,0
+44940,"Sumter, SC",other,3,893,0,5155.0,,,config default,,,,,,,,,0
+44980,"Sunbury, PA",other,2,914,0,9239.0,,,config default,,,,,,,,,0
+45060,"Syracuse, NY",secondary,34,20541,0,32570.0,70.0,8.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/syracuse-ny-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/syracuse-ny-parking,,,,0
+45220,"Tallahassee, FL",other,26,11450,0,29521.0,60.0,8.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/tallahassee-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/tallahassee-parking,$6 to $19,,,0
+45300,"Tampa-St. Petersburg-Clearwater, FL",secondary,233,179894,17,62900.0,130.0,15.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/tampa-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/tampa-parking,$8 to $20,,,0
+45460,"Terre Haute, IN",other,5,1204,0,7217.0,,,config default,,,,,,,,,0
+45500,"Texarkana, TX-AR",other,2,695,0,3977.0,,,config default,,,,,,,,,0
+45580,"Thomaston, GA",other,1,620,0,1015.0,,,config default,,,,,,,,,0
+45740,"Toccoa, GA",other,1,145,0,1181.0,,,config default,,,,,,,,,0
+45780,"Toledo, OH",other,24,15358,0,15796.0,,,config default,,,,,,,,,0
+45820,"Topeka, KS",other,16,6214,0,15049.0,,,config default,,,,,,,,,0
+45900,"Traverse City, MI",other,4,1721,0,8044.0,,,config default,,,,,,,,,0
+45940,"Trenton-Princeton, NJ",secondary,38,23378,2,54876.0,100.0,12.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",,Unreserved monthly and all-day transient in the CBD core.,,,,,,,0
+46060,"Tucson, AZ",secondary,59,38014,10,26764.0,70.0,10.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/tucson-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/tucson-parking,$5 to $15,,,0
+46140,"Tulsa, OK",secondary,64,40673,3,24974.0,60.0,8.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/tulsa-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/tulsa-parking,$5 to $10,,,0
+46180,"Tupelo, MS",other,2,730,0,6591.0,,,config default,,,,,,,,,0
+46220,"Tuscaloosa, AL",other,6,3505,0,10396.0,,,config default,,,,,,,,,0
+46340,"Tyler, TX",other,9,3899,0,10992.0,,,config default,,,,,,,,,0
+46520,"Urban Honolulu, HI",major,181,82762,14,58751.0,250.0,25.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/honolulu-parking,Unreserved monthly and all-day transient in the CBD core.,,,https://spothero.com/city/honolulu-parking,$8 to $16,,,1
+46540,"Utica-Rome, NY",other,7,7087,0,9432.0,,,config default,,,,,,,,,0
+46660,"Valdosta, GA",other,3,2041,0,4385.0,,,config default,,,,,,,,,0
+46700,"Vallejo, CA",other,5,1972,0,7088.0,,,config default,,,,,,,,,0
+46980,"Vicksburg, MS",other,8,2290,0,1842.0,,,config default,,,,,,,,,0
+47260,"Virginia Beach-Chesapeake-Norfolk, VA-NC",other,94,55910,0,14752.0,,,config default,,,,,,,,,0
+47300,"Visalia, CA",other,7,2863,0,12055.0,,,config default,,,,,,,,,0
+47380,"Waco, TX",other,15,6135,0,11532.0,,,config default,,,,,,,,,0
+47620,"Warren, PA",other,3,1098,0,4116.0,,,config default,,,,,,,,,0
+47900,"Washington-Arlington-Alexandria, DC-VA-MD-WV",gateway,958,428938,12,30789.0,280.0,25.0,"~ analyst estimate, cross-checked against SpotHero city rates (26 Oct 2026)",https://spothero.com/city/washington-dc-parking,Unreserved monthly and all-day transient in the CBD core.,Washington DC 18%,Washington DC 18% (https://otr.cfo.dc.gov/release/parking-sales-and-use-tax-rate-increase),https://spothero.com/city/washington-dc-parking,$14 to $22,250.0,270.0,0
+47930,"Waterbury-Shelton, CT",other,20,10163,0,11731.0,,,config default,,,,,,,,,0
+47940,"Waterloo-Cedar Falls, IA",other,3,1842,0,3623.0,,,config default,,,,,,,,,0
+48060,"Watertown-Fort Drum, NY",other,1,197,0,4904.0,,,config default,,,,,,,,,0
+48140,"Wausau, WI",other,7,3201,0,4451.0,,,config default,,,,,,,,,0
+48200,"Waynesville, NC",other,1,245,0,2996.0,,,config default,,,,,,,,,0
+48260,"Weirton-Steubenville, WV-OH",other,2,741,0,476.0,,,config default,,,,,,,,,0
+48300,"Wenatchee-East Wenatchee, WA",other,1,519,0,3314.0,,,config default,,,,,,,,,0
+48540,"Wheeling, WV-OH",other,6,1435,0,6469.0,,,config default,,,,,,,,,0
+48580,"Whitewater-Elkhorn, WI",other,1,0,0,2508.0,,,config default,,,,,,,,,0
+48660,"Wichita Falls, TX",other,1,400,0,6623.0,,,config default,,,,,,,,,0
+48620,"Wichita, KS",other,21,12011,0,25157.0,,,config default,,,,,,,,,0
+48700,"Williamsport, PA",other,4,637,0,5041.0,,,config default,,,,,,,,,0
+48900,"Wilmington, NC",other,12,7432,0,11387.0,,,config default,,,,,,,,,0
+48980,"Wilson, NC",other,1,412,0,3480.0,,,config default,,,,,,,,,0
+49020,"Winchester, VA-WV",other,9,4070,0,5457.0,,,config default,,,,,,,,,0
+49080,"Winnemucca, NV",other,2,0,0,2004.0,,,config default,,,,,,,,,0
+49100,"Winona, MN",other,1,291,0,2647.0,,,config default,,,,,,,,,0
+49180,"Winston-Salem, NC",other,27,13704,0,22144.0,,,config default,,,,,,,,,0
+49220,"Wisconsin Rapids-Marshfield, WI",other,1,550,0,6760.0,,,config default,,,,,,,,,0
+49340,"Worcester, MA",other,38,22028,0,19136.0,,,config default,,,,,,,,,0
+49380,"Worthington, MN",other,1,0,0,325.0,,,config default,,,,,,,,,0
+49620,"York-Hanover, PA",other,8,4092,0,7473.0,,,config default,,,,,,,,,0
+49660,"Youngstown-Warren, OH",other,7,3112,0,9694.0,,,config default,,,,,,,,,0
+49740,"Yuma, AZ",other,2,674,0,5680.0,,,config default,,,,,,,,,0

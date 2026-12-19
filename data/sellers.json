@@ -1,0 +1,117 @@
+[
+ {
+  "name": "InterPark",
+  "lead": "Selling down its garage book: the seller of Arkview's Logan Square garage has more on the market now.",
+  "facts": [
+   {
+    "text": "Sold Logan Square Garage (704 spaces, Philadelphia) to Arkview, closed ~November 2025; CBRE marketed it",
+    "url": "https://www.bisnow.com/news/philadelphia/commercial-real-estate/center-city-parking-deck-for-sale-interpark-cbre-130122"
+   },
+   {
+    "text": "Sold three Chicago garages to Clermont in May 2025, part of a four-garage portfolio: Rolls-Royce Garage (~$12.4M), Randolph and Lake ($70.0M) and MartParc Orleans ($12.5M)",
+    "url": "https://www.costar.com/article/448478912/investor-based-in-canada-buys-four-chicago-parking-garages-totaling-over-3000-spaces"
+   },
+   {
+    "text": "Gaviidae Common garage, Minneapolis (374 automated stalls), on the market at $10.2M; seller UGP Gaviidae Common LLC, an InterPark entity",
+    "listing": "P026"
+   },
+   {
+    "text": "Mar-Ten Parking Ramp, Minneapolis (443 spaces), exclusive to Newmark; its web link is InterPark's iParkit brand, so likely another InterPark sale (unconfirmed)",
+    "listing": "P007"
+   }
+  ],
+  "garages": [
+   "G010201",
+   "G010624",
+   "G010610",
+   "G010198",
+   "G014324",
+   "G014316",
+   "G014326",
+   "G014294",
+   "G010617",
+   "G014337",
+   "G014280",
+   "G014284",
+   "G014325",
+   "G014311",
+   "G014322",
+   "G014276",
+   "G014310",
+   "G014295",
+   "G014339",
+   "G014272",
+   "G010203",
+   "G014342",
+   "G010637",
+   "G010614",
+   "G001848",
+   "G014726",
+   "G014323",
+   "G018155",
+   "G018152",
+   "G014799",
+   "G018156",
+   "G014675",
+   "G018151",
+   "G010636",
+   "G000112",
+   "G000121",
+   "G014289",
+   "G001866",
+   "G014343",
+   "G009661",
+   "G001865",
+   "G010211",
+   "G021659",
+   "G004242",
+   "G009665",
+   "G028793",
+   "G001847",
+   "G030777",
+   "G031093",
+   "G028798",
+   "G031465",
+   "G009656",
+   "G028355",
+   "G014317",
+   "G020035",
+   "G012025",
+   "G012024",
+   "G013797",
+   "G014350",
+   "G009664"
+  ],
+  "n_garages": 60,
+  "note": "Garages linked to InterPark or iParkit by name, operator, brand or website in the map data. Operator links do not prove ownership; InterPark both owns and manages garages."
+ },
+ {
+  "name": "Mobile Infrastructure (NYSE American: BEEP)",
+  "lead": "A listed garage owner rotating assets to repay a credit line due 31 December 2026, with an insider-led take-private bid on the table.",
+  "facts": [
+   {
+    "text": "36-month $100M asset rotation: more than $30M sold at a ~2% implied cap rate and ~$25M more in negotiation (Q2 2026 call, 11 August 2026)",
+    "listing": "PUB-001"
+   },
+   {
+    "text": "Sold Marks Garage, Honolulu (308 stalls), to Bank of Hawaii for $16.5M in 2026",
+    "url": "https://www.hawaiipublicradio.org/local-news/2026-05-22/bank-of-hawaii-purchases-chinatowns-marks-garage-for-employee-parking"
+   },
+   {
+    "text": "Insider-led take-private proposal from Bombe Asset Management (letter 31 July 2026); a special committee is evaluating it",
+    "listing": "PUB-002"
+   }
+  ],
+  "garages": [
+   "G008428",
+   "G003131",
+   "G011666",
+   "G014077",
+   "G005769",
+   "G013850",
+   "G027775"
+  ],
+  "n_garages": 7,
+  "note": "Mobile Infrastructure garages found in the ranked universe by name within their city (7 of the 17 garages its 10-K lists)."
+ }
+]

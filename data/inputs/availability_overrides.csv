@@ -1,0 +1,20 @@
+id,availability,roi,price_label,reason,roi_mode,automated,structure_note
+P001,,,,,leasehold,,"Leasehold of up to 249 years, marketed as a net lease investment: ground rent and lease terms are not in the model"
+P002,,,,,stated_only,,Leased fee: Interstate Parking leases the whole unit triple net through 2029 plus three 5-year options at a flat rent described as below market. Value the lease; the operating model does not apply
+P003,unconfirmed,,,On LoopNet since 11 Sep 2023 and still shown as offered; availability not confirmed,,,
+P005,sold or withdrawn,,,No longer advertised; the June 2026 auction outcome is not public,,,
+P006,,,,,leasehold,,Net lease investment on a ground lease (leasehold) above ground-floor retail: ground rent is not in the model
+P009,,,,,leasehold,,Leasehold condo unit on Battery Park City Authority land: ground rent is not disclosed and not in the model; PILOT is approximated by the property tax line
+P010,,,,,stated_only,,Leased to Icon Parking until 2031 with 2% annual increases: value the lease; the operating model does not apply
+P013,,,,,,,"Also offered for lease, so likely vacant or owner-operated; no NOI given"
+P014,sold or withdrawn,,,Sold by Mobile Infrastructure to Bank of Hawaii in 2026 for $16.5M (Hawaii Public Radio); now a sale comp,,,
+P015,,,,,,,"ABM's lease ran to 30 September 2026, so the unit may now be vacant or re-tenanted"
+P016,,,,,,,"Run by a single-unit operator with no lease in place; the ask appears only in euros (~$3.0M, unconfirmed)"
+P022,,,,,value_add,,"Value-add: 90 of 490 spaces leased; the model assumes a stabilized garage, so year 1 NOI is overstated"
+P025,sold or withdrawn,,,Sold or removed from the market,,,
+P026,,,,,,yes,"Fully automated, so the automated opex share applies; seller is an InterPark entity, the seller of Arkview's Logan Square garage"
+PUB-001,watch,none,Indicative,"Unnamed non-core Mobile Infrastructure assets under negotiation; no garage identified, so no garage ROI",,,
+PUB-002,watch,none,,"Company-level take-private proposal for all of Mobile Infrastructure, not a garage sale; no garage ROI",,,
+PUB-003,closed to bids,,Agreed price,"Negotiated sale to LAZ Parking Realty Investors; buyer already selected, actionable only if the deal fails",,,
+PUB-004,closed to bids,none,,"Offers were due 30 June 2026; site with a garage, fee or ground lease, no garage figures",,,
+PUB-005,closed to bids,,Appraised,"Negotiated sale to the Federal Home Loan Bank of Des Moines at the appraised value, not open to bids",,,

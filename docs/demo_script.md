@@ -1,0 +1,15 @@
+# Demo Script (Three Minutes)
+
+**Open on Overview.** "This is every structured parking garage in the US that the public map knows about, 25,553 facilities after dropping house garages and sheds tagged as parking, sized and placed in its walking-distance market. 20,636 are ranked once private and residential garages are taken out. The score asks one question: how much does this garage look like the six Arkview already owns?"
+
+**Click Calibration.** "Your six garages were geocoded and measured the same way as every other garage: jobs within half a mile, hotels, transit, venues, metro size. Those measurements set the thresholds. Scored against the other five, five of your garages land in the top 6% and Central Station at the 75th percentile, and the six investor trades since 2022 that match the map all sit in the top quarter. Honestly read, jobs density alone gets most of the way there. Below that are the revenue checks: the level is set to Mobile Infrastructure's reported revenue per space, posted rates at your own garages sit where a posted maximum should (Central Station is the miss: its demand is the hotel), and the three listings that state an NOI come in at two to three times the model's figure."
+
+**Click For Sale.** "These are the garages on the market or in a public process right now: broker listings, garage condo units, auctions, city dispositions and distressed situations, each matched to the map and run through a first-pass ROI at the asking price. Where an ask sits far below the model's value, the card shows the gap and withholds the IRR, because the model is then missing something. Two rows touch your portfolio: the ground lease interest under One Dallas Center, and 199 Jefferson in Memphis. Above the list, InterPark, which sold you Logan Square, has Gaviidae on the market and links to 60 more garages in the map: that is a call list."
+
+**Open one listing.** "Every input is editable: monthly rate, transient ticket, parking tax, opex, property tax, reserve, leverage, exit. Where the listing states an NOI, the card leads with the return at that NOI. The exit never assumes the cap rate falls, unless you tick the box for a below-market purchase. The sensitivities show what moves the IRR. The point is to decide in two minutes whether a garage deserves a real underwriting."
+
+**Click Markets.** "Metro rates are estimates, shown next to SpotHero's published figures, and every parking tax links to the city's own page. Seattle and Oakland were wrong in my first pass and are fixed here."
+
+**Click Refine.** "Everything here is public data. One P&L from each of your garages, ICON's rate cards, your target markets and your hurdles would replace the estimates with Arkview's own numbers. That is a day of work."
+
+**Close.** "The limits are on the page: the map misses garages it has not drawn, including three of yours, spaces are estimated for most garages, state sales tax on parking is not in the default, and off-market deals never show up. The monitor is built to be re-run weekly."

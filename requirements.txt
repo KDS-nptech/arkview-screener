@@ -1,0 +1,3 @@
+pyyaml>=6.0
+pytest>=8.0
+# tests/test_roi_parity.py also runs the page calculator under Node (any current version)
