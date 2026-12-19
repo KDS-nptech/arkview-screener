@@ -15,6 +15,6 @@ The screener was built on 26 October 2026 in a cloud workspace. Its code was com
 - **The pipeline code:** Overture ingest (DuckDB on the public S3 release), LODES and TIGER geography, the universe build (footprint merge, point attachment, US filter), sizing (capacity fit and levels), the walking-distance market (jobs and places within 400 m and 800 m), classification and lanes (rules, model-read owner labels and their blind check), pruning and duplicates, the fit score and leave-one-out check, listing geocoding and matching, the comp validation, the Mobile Infrastructure, posted-rate and stated-NOI checks, the defaults module (rate fit and location factor), content fill and export.
 - **Inputs and records:** raw and interim data (Overture extracts, jobs by block), the sweep prompts and raw sweep files, the two review reports, the project state, research-log and open-questions files, and the research files other than the Arkview profile.
 
-## Rebuilding the pipeline
+## The original pipeline
 
-Every stage is described in `docs/methodology.md`, with its parameters in `config.yaml`. The original order was: ingest, geography, universe build, enrich, classify, owner labels, prune, rates merge, fit, listing match, validate, revenue checks, size check, content fill, export, build. A rebuild would run on a newer Overture release and move the numbers somewhat, so `site/data.json` stays the reference until then.
+The README's "Original Pipeline" section lists the original steps in order, with the command each ran and what it did; `docs/methodology.md` has the method behind them and `config.yaml` their parameters. `site/data.json` is the reference output of that run.
